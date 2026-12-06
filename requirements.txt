@@ -1,0 +1,9 @@
+langchain-core>=0.3
+langchain-openai>=0.2
+sqlglot>=25
+scikit-learn>=1.4
+pandas>=2.0
+pytest>=8
+# optional
+mlflow>=2.15
+databricks-langchain

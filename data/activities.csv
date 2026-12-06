@@ -1,0 +1,583 @@
+revision_id,activity_id,name,wbs_code,discipline,zone,level,planned_start,planned_finish,duration_days,total_float_days,percent_complete,status,is_critical
+R01,A0001,Site set-up - B1 Core,1,Civils,Core,B1,2026-01-12,2026-01-25,13,0,100.0,Completed,1
+R01,A0002,Demolition - B1 Core,1,Civils,Core,B1,2026-01-16,2026-01-19,3,5,100.0,Completed,0
+R01,A0003,Utility diversions - B1 Core,1,Civils,Core,B1,2026-01-17,2026-01-24,7,0,100.0,Completed,1
+R01,A0004,Piling - B1 North,2,Civils,North,B1,2026-01-18,2026-01-24,6,20,100.0,Completed,0
+R01,A0005,Piling - B1 South,2,Civils,South,B1,2026-01-19,2026-02-02,14,10,100.0,Completed,0
+R01,A0006,Piling - B1 Core,2,Civils,Core,B1,2026-01-23,2026-02-05,13,0,100.0,Completed,1
+R01,A0007,Pile caps - B1 North,2,Civils,North,B1,2026-01-25,2026-02-05,11,20,100.0,Completed,0
+R01,A0008,Pile caps - B1 South,2,Civils,South,B1,2026-01-28,2026-02-09,12,20,100.0,Completed,0
+R01,A0009,Pile caps - B1 Core,2,Civils,Core,B1,2026-01-30,2026-02-02,3,0,100.0,Completed,1
+R01,A0010,Basement slab - B1 North,2,Civils,North,B1,2026-01-31,2026-02-04,4,15,100.0,Completed,0
+R01,A0011,Basement slab - B1 South,2,Civils,South,B1,2026-02-03,2026-02-09,6,10,100.0,Completed,0
+R01,A0012,Basement slab - B1 Core,2,Civils,Core,B1,2026-02-04,2026-02-16,12,15,100.0,Completed,0
+R01,A0013,Basement walls - B1 North,2,Civils,North,B1,2026-02-06,2026-02-17,11,15,100.0,Completed,0
+R01,A0014,Basement walls - B1 South,2,Civils,South,B1,2026-02-10,2026-02-24,14,0,100.0,Completed,1
+R01,A0015,Basement walls - B1 Core,2,Civils,Core,B1,2026-02-14,2026-02-28,14,0,100.0,Completed,1
+R01,A0016,Columns - L00 North,3,Structures,North,L00,2026-02-16,2026-02-25,9,0,100.0,Completed,1
+R01,A0017,Columns - L00 South,3,Structures,South,L00,2026-02-19,2026-03-01,10,0,100.0,Completed,1
+R01,A0018,Columns - L00 Core,3,Structures,Core,L00,2026-02-21,2026-02-28,7,15,100.0,Completed,0
+R01,A0019,Columns - L01 North,3,Structures,North,L01,2026-02-22,2026-03-09,15,0,100.0,Completed,1
+R01,A0020,Columns - L01 South,3,Structures,South,L01,2026-02-26,2026-03-12,14,0,100.0,Completed,1
+R01,A0021,Columns - L01 Core,3,Structures,Core,L01,2026-03-01,2026-03-09,8,0,100.0,Completed,1
+R01,A0022,Columns - L02 North,3,Structures,North,L02,2026-03-02,2026-03-07,5,20,100.0,Completed,0
+R01,A0023,Columns - L02 South,3,Structures,South,L02,2026-03-04,2026-03-19,15,0,100.0,Completed,1
+R01,A0024,Columns - L02 Core,3,Structures,Core,L02,2026-03-07,2026-03-11,4,15,100.0,Completed,0
+R01,A0025,Columns - L03 North,3,Structures,North,L03,2026-03-08,2026-03-17,9,5,100.0,Completed,0
+R01,A0026,Columns - L03 South,3,Structures,South,L03,2026-03-10,2026-03-18,8,0,100.0,Completed,1
+R01,A0027,Columns - L03 Core,3,Structures,Core,L03,2026-03-12,2026-03-24,12,15,100.0,Completed,0
+R01,A0028,Columns - L04 North,3,Structures,North,L04,2026-03-14,2026-03-29,15,0,100.0,Completed,1
+R01,A0029,Columns - L04 South,3,Structures,South,L04,2026-03-18,2026-04-01,14,0,100.0,Completed,1
+R01,A0030,Columns - L04 Core,3,Structures,Core,L04,2026-03-20,2026-03-31,11,0,100.0,Completed,1
+R01,A0031,Slab pour - L00 North,3,Structures,North,L00,2026-03-22,2026-03-31,9,0,100.0,Completed,1
+R01,A0032,Slab pour - L00 South,3,Structures,South,L00,2026-03-24,2026-04-04,11,0,100.0,Completed,1
+R01,A0033,Slab pour - L00 Core,3,Structures,Core,L00,2026-03-28,2026-04-10,13,0,100.0,Completed,1
+R01,A0034,Slab pour - L01 North,3,Structures,North,L01,2026-04-01,2026-04-09,8,5,100.0,Completed,0
+R01,A0035,Slab pour - L01 South,3,Structures,South,L01,2026-04-04,2026-04-10,6,5,100.0,Completed,0
+R01,A0036,Slab pour - L01 Core,3,Structures,Core,L01,2026-04-05,2026-04-09,4,0,100.0,Completed,1
+R01,A0037,Slab pour - L02 North,3,Structures,North,L02,2026-04-06,2026-04-19,13,0,100.0,Completed,1
+R01,A0038,Slab pour - L02 South,3,Structures,South,L02,2026-04-09,2026-04-24,15,0,100.0,Completed,1
+R01,A0039,Slab pour - L02 Core,3,Structures,Core,L02,2026-04-12,2026-04-16,4,0,100.0,Completed,1
+R01,A0040,Slab pour - L03 North,3,Structures,North,L03,2026-04-14,2026-04-18,4,20,100.0,Completed,0
+R01,A0041,Slab pour - L03 South,3,Structures,South,L03,2026-04-16,2026-04-23,7,10,100.0,Completed,0
+R01,A0042,Slab pour - L03 Core,3,Structures,Core,L03,2026-04-18,2026-05-01,13,10,100.0,Completed,0
+R01,A0043,Slab pour - L04 North,3,Structures,North,L04,2026-04-21,2026-04-26,5,20,100.0,Completed,0
+R01,A0044,Slab pour - L04 South,3,Structures,South,L04,2026-04-22,2026-04-30,8,0,100.0,Completed,1
+R01,A0045,Slab pour - L04 Core,3,Structures,Core,L04,2026-04-24,2026-05-07,13,0,100.0,Completed,1
+R01,A0046,Core walls - L00 North,3,Structures,North,L00,2026-04-28,2026-05-12,14,0,100.0,Completed,1
+R01,A0047,Core walls - L00 South,3,Structures,South,L00,2026-04-30,2026-05-13,13,10,100.0,Completed,0
+R01,A0048,Core walls - L00 Core,3,Structures,Core,L00,2026-05-04,2026-05-16,12,0,100.0,Completed,1
+R01,A0049,Core walls - L01 North,3,Structures,North,L01,2026-05-08,2026-05-13,5,5,100.0,Completed,0
+R01,A0050,Core walls - L01 South,3,Structures,South,L01,2026-05-09,2026-05-23,14,10,100.0,Completed,0
+R01,A0051,Core walls - L01 Core,3,Structures,Core,L01,2026-05-12,2026-05-17,5,0,100.0,Completed,1
+R01,A0052,Core walls - L02 North,3,Structures,North,L02,2026-05-14,2026-05-23,9,0,100.0,Completed,1
+R01,A0053,Core walls - L02 South,3,Structures,South,L02,2026-05-17,2026-05-30,13,0,100.0,Completed,1
+R01,A0054,Core walls - L02 Core,3,Structures,Core,L02,2026-05-19,2026-05-30,11,5,100.0,Completed,0
+R01,A0055,Core walls - L03 North,3,Structures,North,L03,2026-05-22,2026-06-04,13,20,100.0,Completed,0
+R01,A0056,Core walls - L03 South,3,Structures,South,L03,2026-05-24,2026-06-08,15,10,100.0,Completed,0
+R01,A0057,Core walls - L03 Core,3,Structures,Core,L03,2026-05-27,2026-06-02,6,15,100.0,Completed,0
+R01,A0058,Core walls - L04 North,3,Structures,North,L04,2026-05-29,2026-06-13,15,0,100.0,Completed,1
+R01,A0059,Core walls - L04 South,3,Structures,South,L04,2026-06-02,2026-06-11,9,20,100.0,Completed,0
+R01,A0060,Core walls - L04 Core,3,Structures,Core,L04,2026-06-03,2026-06-07,4,15,100.0,Completed,0
+R01,A0061,Curtain wall install - L00 North,4,Facade,North,L00,2026-06-06,2026-06-18,12,0,100.0,Completed,1
+R01,A0062,Curtain wall install - L00 South,4,Facade,South,L00,2026-06-08,2026-06-16,8,10,100.0,Completed,0
+R01,A0063,Curtain wall install - L00 Core,4,Facade,Core,L00,2026-06-10,2026-06-23,13,0,100.0,Completed,1
+R01,A0064,Curtain wall install - L01 North,4,Facade,North,L01,2026-06-14,2026-06-23,9,0,100.0,Completed,1
+R01,A0065,Curtain wall install - L01 South,4,Facade,South,L01,2026-06-15,2026-06-25,10,0,100.0,Completed,1
+R01,A0066,Curtain wall install - L01 Core,4,Facade,Core,L01,2026-06-17,2026-06-24,7,5,100.0,Completed,0
+R01,A0067,Curtain wall install - L02 North,4,Facade,North,L02,2026-06-20,2026-06-26,6,0,100.0,Completed,1
+R01,A0068,Curtain wall install - L02 South,4,Facade,South,L02,2026-06-23,2026-07-04,11,15,100.0,Completed,0
+R01,A0069,Curtain wall install - L02 Core,4,Facade,Core,L02,2026-06-27,2026-07-04,7,20,100.0,Completed,0
+R01,A0070,Curtain wall install - L03 North,4,Facade,North,L03,2026-06-29,2026-07-11,12,0,100.0,Completed,1
+R01,A0071,Curtain wall install - L03 South,4,Facade,South,L03,2026-07-02,2026-07-14,12,0,100.0,Completed,1
+R01,A0072,Curtain wall install - L03 Core,4,Facade,Core,L03,2026-07-04,2026-07-12,8,0,100.0,Completed,1
+R01,A0073,Curtain wall install - L04 North,4,Facade,North,L04,2026-07-07,2026-07-12,5,0,100.0,Completed,1
+R01,A0074,Curtain wall install - L04 South,4,Facade,South,L04,2026-07-08,2026-07-18,10,0,100.0,Completed,1
+R01,A0075,Curtain wall install - L04 Core,4,Facade,Core,L04,2026-07-10,2026-07-25,15,0,100.0,Completed,1
+R01,A0076,Roof membrane - Roof North,4,Facade,North,Roof,2026-07-13,2026-07-17,4,0,100.0,Completed,1
+R01,A0077,Roof membrane - Roof South,4,Facade,South,Roof,2026-07-14,2026-07-27,13,10,100.0,Completed,0
+R01,A0078,Roof membrane - Roof Core,4,Facade,Core,Roof,2026-07-18,2026-08-02,15,0,100.0,Completed,1
+R01,A0079,Glazing - L00 North,4,Facade,North,L00,2026-07-23,2026-08-01,9,20,100.0,Completed,0
+R01,A0080,Glazing - L00 South,4,Facade,South,L00,2026-07-25,2026-07-29,4,5,100.0,Completed,0
+R01,A0081,Glazing - L00 Core,4,Facade,Core,L00,2026-07-28,2026-08-06,9,20,100.0,Completed,0
+R01,A0082,Glazing - L01 North,4,Facade,North,L01,2026-07-31,2026-08-10,10,10,100.0,Completed,0
+R01,A0083,Glazing - L01 South,4,Facade,South,L01,2026-08-04,2026-08-11,7,15,100.0,Completed,0
+R01,A0084,Glazing - L01 Core,4,Facade,Core,L01,2026-08-07,2026-08-10,3,0,100.0,Completed,1
+R01,A0085,Glazing - L02 North,4,Facade,North,L02,2026-08-08,2026-08-22,14,0,100.0,Completed,1
+R01,A0086,Glazing - L02 South,4,Facade,South,L02,2026-08-12,2026-08-25,13,0,100.0,Completed,1
+R01,A0087,Glazing - L02 Core,4,Facade,Core,L02,2026-08-15,2026-08-30,15,2,100.0,Completed,0
+R01,A0088,Glazing - L03 North,4,Facade,North,L03,2026-08-20,2026-09-04,15,15,80.0,In progress,0
+R01,A0089,Glazing - L03 South,4,Facade,South,L03,2026-08-23,2026-08-31,8,2,100.0,Completed,0
+R01,A0090,Glazing - L03 Core,4,Facade,Core,L03,2026-08-25,2026-09-01,7,15,100.0,Completed,0
+R01,A0091,Glazing - L04 North,4,Facade,North,L04,2026-08-27,2026-09-01,5,5,100.0,Completed,0
+R01,A0092,Glazing - L04 South,4,Facade,South,L04,2026-08-30,2026-09-02,3,15,67.0,In progress,0
+R01,A0093,Glazing - L04 Core,4,Facade,Core,L04,2026-09-01,2026-09-15,14,10,0.0,In progress,0
+R01,A0094,Ductwork first fix - L00 North,5,MEP,North,L00,2026-09-03,2026-09-14,11,15,0.0,Not started,0
+R01,A0095,Ductwork first fix - L00 South,5,MEP,South,L00,2026-09-05,2026-09-16,11,10,0.0,Not started,0
+R01,A0096,Ductwork first fix - L00 Core,5,MEP,Core,L00,2026-09-08,2026-09-21,13,0,0.0,Not started,1
+R01,A0097,Ductwork first fix - L01 North,5,MEP,North,L01,2026-09-12,2026-09-25,13,0,0.0,Not started,1
+R01,A0098,Ductwork first fix - L01 South,5,MEP,South,L01,2026-09-14,2026-09-26,12,0,0.0,Not started,1
+R01,A0099,Ductwork first fix - L01 Core,5,MEP,Core,L01,2026-09-17,2026-09-22,5,2,0.0,Not started,0
+R01,A0100,Ductwork first fix - L02 North,5,MEP,North,L02,2026-09-18,2026-10-03,15,0,0.0,Not started,1
+R01,A0101,Ductwork first fix - L02 South,5,MEP,South,L02,2026-09-23,2026-10-04,11,2,0.0,Not started,0
+R01,A0102,Ductwork first fix - L02 Core,5,MEP,Core,L02,2026-09-27,2026-09-30,3,5,0.0,Not started,0
+R01,A0103,Ductwork first fix - L03 North,5,MEP,North,L03,2026-09-29,2026-10-07,8,2,0.0,Not started,0
+R01,A0104,Ductwork first fix - L03 South,5,MEP,South,L03,2026-09-30,2026-10-03,3,10,0.0,Not started,0
+R01,A0105,Ductwork first fix - L03 Core,5,MEP,Core,L03,2026-10-02,2026-10-10,8,2,0.0,Not started,0
+R01,A0106,Ductwork first fix - L04 North,5,MEP,North,L04,2026-10-03,2026-10-09,6,2,0.0,Not started,0
+R01,A0107,Ductwork first fix - L04 South,5,MEP,South,L04,2026-10-06,2026-10-12,6,15,0.0,Not started,0
+R01,A0108,Ductwork first fix - L04 Core,5,MEP,Core,L04,2026-10-07,2026-10-11,4,15,0.0,Not started,0
+R01,A0109,Containment - L00 North,5,MEP,North,L00,2026-10-09,2026-10-23,14,2,0.0,Not started,0
+R01,A0110,Containment - L00 South,5,MEP,South,L00,2026-10-13,2026-10-17,4,0,0.0,Not started,1
+R01,A0111,Containment - L00 Core,5,MEP,Core,L00,2026-10-14,2026-10-29,15,20,0.0,Not started,0
+R01,A0112,Containment - L01 North,5,MEP,North,L01,2026-10-19,2026-10-24,5,0,0.0,Not started,1
+R01,A0113,Containment - L01 South,5,MEP,South,L01,2026-10-22,2026-11-01,10,0,0.0,Not started,1
+R01,A0114,Containment - L01 Core,5,MEP,Core,L01,2026-10-25,2026-10-30,5,0,0.0,Not started,1
+R01,A0115,Containment - L02 North,5,MEP,North,L02,2026-10-28,2026-11-08,11,0,0.0,Not started,1
+R01,A0116,Containment - L02 South,5,MEP,South,L02,2026-10-30,2026-11-08,9,0,0.0,Not started,1
+R01,A0117,Containment - L02 Core,5,MEP,Core,L02,2026-11-02,2026-11-13,11,10,0.0,Not started,0
+R01,A0118,Containment - L03 North,5,MEP,North,L03,2026-11-04,2026-11-18,14,5,0.0,Not started,0
+R01,A0119,Containment - L03 South,5,MEP,South,L03,2026-11-07,2026-11-21,14,2,0.0,Not started,0
+R01,A0120,Containment - L03 Core,5,MEP,Core,L03,2026-11-11,2026-11-20,9,0,0.0,Not started,1
+R01,A0121,Containment - L04 North,5,MEP,North,L04,2026-11-13,2026-11-26,13,20,0.0,Not started,0
+R01,A0122,Containment - L04 South,5,MEP,South,L04,2026-11-17,2026-11-27,10,15,0.0,Not started,0
+R01,A0123,Containment - L04 Core,5,MEP,Core,L04,2026-11-19,2026-11-29,10,0,0.0,Not started,1
+R01,A0124,Pipework first fix - L00 North,5,MEP,North,L00,2026-11-21,2026-11-27,6,2,0.0,Not started,0
+R01,A0125,Pipework first fix - L00 South,5,MEP,South,L00,2026-11-23,2026-11-27,4,0,0.0,Not started,1
+R01,A0126,Pipework first fix - L00 Core,5,MEP,Core,L00,2026-11-26,2026-11-29,3,0,0.0,Not started,1
+R01,A0127,Pipework first fix - L01 North,5,MEP,North,L01,2026-11-27,2026-12-08,11,2,0.0,Not started,0
+R01,A0128,Pipework first fix - L01 South,5,MEP,South,L01,2026-11-29,2026-12-11,12,0,0.0,Not started,1
+R01,A0129,Pipework first fix - L01 Core,5,MEP,Core,L01,2026-12-01,2026-12-04,3,15,0.0,Not started,0
+R01,A0130,Pipework first fix - L02 North,5,MEP,North,L02,2026-12-04,2026-12-18,14,2,0.0,Not started,0
+R01,A0131,Pipework first fix - L02 South,5,MEP,South,L02,2026-12-06,2026-12-09,3,15,0.0,Not started,0
+R01,A0132,Pipework first fix - L02 Core,5,MEP,Core,L02,2026-12-07,2026-12-11,4,15,0.0,Not started,0
+R01,A0133,Pipework first fix - L03 North,5,MEP,North,L03,2026-12-08,2026-12-16,8,0,0.0,Not started,1
+R01,A0134,Pipework first fix - L03 South,5,MEP,South,L03,2026-12-09,2026-12-20,11,0,0.0,Not started,1
+R01,A0135,Pipework first fix - L03 Core,5,MEP,Core,L03,2026-12-13,2026-12-20,7,0,0.0,Not started,1
+R01,A0136,Pipework first fix - L04 North,5,MEP,North,L04,2026-12-14,2026-12-24,10,15,0.0,Not started,0
+R01,A0137,Pipework first fix - L04 South,5,MEP,South,L04,2026-12-16,2026-12-27,11,0,0.0,Not started,1
+R01,A0138,Pipework first fix - L04 Core,5,MEP,Core,L04,2026-12-20,2027-01-03,14,10,0.0,Not started,0
+R01,A0139,Ductwork second fix - L00 North,6,MEP,North,L00,2026-12-23,2027-01-04,12,10,0.0,Not started,0
+R01,A0140,Ductwork second fix - L00 South,6,MEP,South,L00,2026-12-26,2027-01-01,6,5,0.0,Not started,0
+R01,A0141,Ductwork second fix - L00 Core,6,MEP,Core,L00,2026-12-28,2027-01-12,15,0,0.0,Not started,1
+R01,A0142,Ductwork second fix - L01 North,6,MEP,North,L01,2026-12-31,2027-01-06,6,0,0.0,Not started,1
+R01,A0143,Ductwork second fix - L01 South,6,MEP,South,L01,2027-01-03,2027-01-07,4,2,0.0,Not started,0
+R01,A0144,Ductwork second fix - L01 Core,6,MEP,Core,L01,2027-01-05,2027-01-14,9,2,0.0,Not started,0
+R01,A0145,Ductwork second fix - L02 North,6,MEP,North,L02,2027-01-07,2027-01-16,9,2,0.0,Not started,0
+R01,A0146,Ductwork second fix - L02 South,6,MEP,South,L02,2027-01-10,2027-01-20,10,0,0.0,Not started,1
+R01,A0147,Ductwork second fix - L02 Core,6,MEP,Core,L02,2027-01-14,2027-01-17,3,0,0.0,Not started,1
+R01,A0148,Ductwork second fix - L03 North,6,MEP,North,L03,2027-01-17,2027-01-30,13,5,0.0,Not started,0
+R01,A0149,Ductwork second fix - L03 South,6,MEP,South,L03,2027-01-19,2027-01-23,4,20,0.0,Not started,0
+R01,A0150,Ductwork second fix - L03 Core,6,MEP,Core,L03,2027-01-22,2027-01-31,9,5,0.0,Not started,0
+R01,A0151,Ductwork second fix - L04 North,6,MEP,North,L04,2027-01-23,2027-01-31,8,0,0.0,Not started,1
+R01,A0152,Ductwork second fix - L04 South,6,MEP,South,L04,2027-01-24,2027-01-30,6,20,0.0,Not started,0
+R01,A0153,Ductwork second fix - L04 Core,6,MEP,Core,L04,2027-01-27,2027-02-02,6,10,0.0,Not started,0
+R01,A0154,Final connections - L00 North,6,MEP,North,L00,2027-01-28,2027-02-07,10,0,0.0,Not started,1
+R01,A0155,Final connections - L00 South,6,MEP,South,L00,2027-01-30,2027-02-08,9,10,0.0,Not started,0
+R01,A0156,Final connections - L00 Core,6,MEP,Core,L00,2027-02-01,2027-02-08,7,2,0.0,Not started,0
+R01,A0157,Final connections - L01 North,6,MEP,North,L01,2027-02-02,2027-02-08,6,0,0.0,Not started,1
+R01,A0158,Final connections - L01 South,6,MEP,South,L01,2027-02-05,2027-02-15,10,2,0.0,Not started,0
+R01,A0159,Final connections - L01 Core,6,MEP,Core,L01,2027-02-07,2027-02-11,4,20,0.0,Not started,0
+R01,A0160,Final connections - L02 North,6,MEP,North,L02,2027-02-10,2027-02-23,13,0,0.0,Not started,1
+R01,A0161,Final connections - L02 South,6,MEP,South,L02,2027-02-12,2027-02-15,3,5,0.0,Not started,0
+R01,A0162,Final connections - L02 Core,6,MEP,Core,L02,2027-02-13,2027-02-28,15,20,0.0,Not started,0
+R01,A0163,Final connections - L03 North,6,MEP,North,L03,2027-02-17,2027-02-22,5,5,0.0,Not started,0
+R01,A0164,Final connections - L03 South,6,MEP,South,L03,2027-02-19,2027-03-01,10,20,0.0,Not started,0
+R01,A0165,Final connections - L03 Core,6,MEP,Core,L03,2027-02-22,2027-02-28,6,20,0.0,Not started,0
+R01,A0166,Final connections - L04 North,6,MEP,North,L04,2027-02-23,2027-02-26,3,5,0.0,Not started,0
+R01,A0167,Final connections - L04 South,6,MEP,South,L04,2027-02-24,2027-03-05,9,20,0.0,Not started,0
+R01,A0168,Final connections - L04 Core,6,MEP,Core,L04,2027-02-26,2027-03-07,9,15,0.0,Not started,0
+R01,A0169,Lighting install - L00 North,6,MEP,North,L00,2027-02-28,2027-03-15,15,15,0.0,Not started,0
+R01,A0170,Lighting install - L00 South,6,MEP,South,L00,2027-03-04,2027-03-11,7,0,0.0,Not started,1
+R01,A0171,Lighting install - L00 Core,6,MEP,Core,L00,2027-03-07,2027-03-21,14,2,0.0,Not started,0
+R01,A0172,Lighting install - L01 North,6,MEP,North,L01,2027-03-11,2027-03-26,15,0,0.0,Not started,1
+R01,A0173,Lighting install - L01 South,6,MEP,South,L01,2027-03-16,2027-03-29,13,0,0.0,Not started,1
+R01,A0174,Lighting install - L01 Core,6,MEP,Core,L01,2027-03-18,2027-03-28,10,0,0.0,Not started,1
+R01,A0175,Lighting install - L02 North,6,MEP,North,L02,2027-03-21,2027-03-27,6,0,0.0,Not started,1
+R01,A0176,Lighting install - L02 South,6,MEP,South,L02,2027-03-22,2027-03-28,6,2,0.0,Not started,0
+R01,A0177,Lighting install - L02 Core,6,MEP,Core,L02,2027-03-25,2027-04-06,12,2,0.0,Not started,0
+R01,A0178,Lighting install - L03 North,6,MEP,North,L03,2027-03-27,2027-04-07,11,2,0.0,Not started,0
+R01,A0179,Lighting install - L03 South,6,MEP,South,L03,2027-03-30,2027-04-13,14,0,0.0,Not started,1
+R01,A0180,Lighting install - L03 Core,6,MEP,Core,L03,2027-04-01,2027-04-04,3,5,0.0,Not started,0
+R01,A0181,Lighting install - L04 North,6,MEP,North,L04,2027-04-03,2027-04-15,12,0,0.0,Not started,1
+R01,A0182,Lighting install - L04 South,6,MEP,South,L04,2027-04-07,2027-04-18,11,20,0.0,Not started,0
+R01,A0183,Lighting install - L04 Core,6,MEP,Core,L04,2027-04-09,2027-04-14,5,20,0.0,Not started,0
+R01,A0184,Partitions - L00 North,7,Architectural,North,L00,2027-04-10,2027-04-21,11,15,0.0,Not started,0
+R01,A0185,Partitions - L00 South,7,Architectural,South,L00,2027-04-12,2027-04-17,5,5,0.0,Not started,0
+R01,A0186,Partitions - L00 Core,7,Architectural,Core,L00,2027-04-13,2027-04-25,12,0,0.0,Not started,1
+R01,A0187,Partitions - L01 North,7,Architectural,North,L01,2027-04-15,2027-04-28,13,10,0.0,Not started,0
+R01,A0188,Partitions - L01 South,7,Architectural,South,L01,2027-04-17,2027-04-26,9,20,0.0,Not started,0
+R01,A0189,Partitions - L01 Core,7,Architectural,Core,L01,2027-04-18,2027-04-30,12,20,0.0,Not started,0
+R01,A0190,Partitions - L02 North,7,Architectural,North,L02,2027-04-22,2027-05-04,12,5,0.0,Not started,0
+R01,A0191,Partitions - L02 South,7,Architectural,South,L02,2027-04-26,2027-04-29,3,20,0.0,Not started,0
+R01,A0192,Partitions - L02 Core,7,Architectural,Core,L02,2027-04-28,2027-05-02,4,0,0.0,Not started,1
+R01,A0193,Partitions - L03 North,7,Architectural,North,L03,2027-05-01,2027-05-14,13,0,0.0,Not started,1
+R01,A0194,Partitions - L03 South,7,Architectural,South,L03,2027-05-05,2027-05-17,12,10,0.0,Not started,0
+R01,A0195,Partitions - L03 Core,7,Architectural,Core,L03,2027-05-08,2027-05-16,8,10,0.0,Not started,0
+R01,A0196,Partitions - L04 North,7,Architectural,North,L04,2027-05-11,2027-05-17,6,10,0.0,Not started,0
+R01,A0197,Partitions - L04 South,7,Architectural,South,L04,2027-05-13,2027-05-27,14,10,0.0,Not started,0
+R01,A0198,Partitions - L04 Core,7,Architectural,Core,L04,2027-05-16,2027-05-22,6,0,0.0,Not started,1
+R01,A0199,Ceilings - L00 North,7,Architectural,North,L00,2027-05-17,2027-05-26,9,15,0.0,Not started,0
+R01,A0200,Ceilings - L00 South,7,Architectural,South,L00,2027-05-20,2027-06-02,13,20,0.0,Not started,0
+R01,A0201,Ceilings - L00 Core,7,Architectural,Core,L00,2027-05-23,2027-05-30,7,10,0.0,Not started,0
+R01,A0202,Ceilings - L01 North,7,Architectural,North,L01,2027-05-24,2027-06-01,8,5,0.0,Not started,0
+R01,A0203,Ceilings - L01 South,7,Architectural,South,L01,2027-05-26,2027-05-29,3,2,0.0,Not started,0
+R01,A0204,Ceilings - L01 Core,7,Architectural,Core,L01,2027-05-29,2027-06-10,12,2,0.0,Not started,0
+R01,A0205,Ceilings - L02 North,7,Architectural,North,L02,2027-05-31,2027-06-04,4,20,0.0,Not started,0
+R01,A0206,Ceilings - L02 South,7,Architectural,South,L02,2027-06-01,2027-06-12,11,0,0.0,Not started,1
+R01,A0207,Ceilings - L02 Core,7,Architectural,Core,L02,2027-06-04,2027-06-15,11,10,0.0,Not started,0
+R01,A0208,Ceilings - L03 North,7,Architectural,North,L03,2027-06-07,2027-06-12,5,5,0.0,Not started,0
+R01,A0209,Ceilings - L03 South,7,Architectural,South,L03,2027-06-08,2027-06-12,4,15,0.0,Not started,0
+R01,A0210,Ceilings - L03 Core,7,Architectural,Core,L03,2027-06-10,2027-06-18,8,2,0.0,Not started,0
+R01,A0211,Ceilings - L04 North,7,Architectural,North,L04,2027-06-12,2027-06-17,5,5,0.0,Not started,0
+R01,A0212,Ceilings - L04 South,7,Architectural,South,L04,2027-06-15,2027-06-26,11,0,0.0,Not started,1
+R01,A0213,Ceilings - L04 Core,7,Architectural,Core,L04,2027-06-19,2027-06-26,7,0,0.0,Not started,1
+R01,A0214,Floor finishes - L00 North,7,Architectural,North,L00,2027-06-22,2027-07-07,15,5,0.0,Not started,0
+R01,A0215,Floor finishes - L00 South,7,Architectural,South,L00,2027-06-25,2027-07-06,11,0,0.0,Not started,1
+R01,A0216,Floor finishes - L00 Core,7,Architectural,Core,L00,2027-06-29,2027-07-12,13,0,0.0,Not started,1
+R01,A0217,Floor finishes - L01 North,7,Architectural,North,L01,2027-07-03,2027-07-10,7,2,0.0,Not started,0
+R01,A0218,Floor finishes - L01 South,7,Architectural,South,L01,2027-07-04,2027-07-08,4,0,0.0,Not started,1
+R01,A0219,Floor finishes - L01 Core,7,Architectural,Core,L01,2027-07-05,2027-07-12,7,0,0.0,Not started,1
+R01,A0220,Floor finishes - L02 North,7,Architectural,North,L02,2027-07-08,2027-07-12,4,2,0.0,Not started,0
+R01,A0221,Floor finishes - L02 South,7,Architectural,South,L02,2027-07-09,2027-07-20,11,5,0.0,Not started,0
+R01,A0222,Floor finishes - L02 Core,7,Architectural,Core,L02,2027-07-12,2027-07-19,7,20,0.0,Not started,0
+R01,A0223,Floor finishes - L03 North,7,Architectural,North,L03,2027-07-13,2027-07-25,12,15,0.0,Not started,0
+R01,A0224,Floor finishes - L03 South,7,Architectural,South,L03,2027-07-16,2027-07-30,14,0,0.0,Not started,1
+R01,A0225,Floor finishes - L03 Core,7,Architectural,Core,L03,2027-07-20,2027-07-26,6,5,0.0,Not started,0
+R01,A0226,Floor finishes - L04 North,7,Architectural,North,L04,2027-07-22,2027-08-04,13,0,0.0,Not started,1
+R01,A0227,Floor finishes - L04 South,7,Architectural,South,L04,2027-07-25,2027-08-05,11,10,0.0,Not started,0
+R01,A0228,Floor finishes - L04 Core,7,Architectural,Core,L04,2027-07-27,2027-08-03,7,0,0.0,Not started,1
+R01,A0229,Joinery - L00 North,7,Architectural,North,L00,2027-07-30,2027-08-03,4,0,0.0,Not started,1
+R01,A0230,Joinery - L00 South,7,Architectural,South,L00,2027-08-01,2027-08-10,9,15,0.0,Not started,0
+R01,A0231,Joinery - L00 Core,7,Architectural,Core,L00,2027-08-02,2027-08-05,3,5,0.0,Not started,0
+R01,A0232,Joinery - L01 North,7,Architectural,North,L01,2027-08-03,2027-08-11,8,5,0.0,Not started,0
+R01,A0233,Joinery - L01 South,7,Architectural,South,L01,2027-08-05,2027-08-18,13,0,0.0,Not started,1
+R01,A0234,Joinery - L01 Core,7,Architectural,Core,L01,2027-08-09,2027-08-14,5,0,0.0,Not started,1
+R01,A0235,Joinery - L02 North,7,Architectural,North,L02,2027-08-12,2027-08-22,10,15,0.0,Not started,0
+R01,A0236,Joinery - L02 South,7,Architectural,South,L02,2027-08-15,2027-08-29,14,0,0.0,Not started,1
+R01,A0237,Joinery - L02 Core,7,Architectural,Core,L02,2027-08-17,2027-08-28,11,15,0.0,Not started,0
+R01,A0238,Joinery - L03 North,7,Architectural,North,L03,2027-08-19,2027-08-23,4,20,0.0,Not started,0
+R01,A0239,Joinery - L03 South,7,Architectural,South,L03,2027-08-20,2027-09-03,14,20,0.0,Not started,0
+R01,A0240,Joinery - L03 Core,7,Architectural,Core,L03,2027-08-22,2027-09-02,11,20,0.0,Not started,0
+R01,A0241,Joinery - L04 North,7,Architectural,North,L04,2027-08-26,2027-09-03,8,0,0.0,Not started,1
+R01,A0242,Joinery - L04 South,7,Architectural,South,L04,2027-08-27,2027-09-07,11,0,0.0,Not started,1
+R01,A0243,Joinery - L04 Core,7,Architectural,Core,L04,2027-08-29,2027-09-07,9,20,0.0,Not started,0
+R01,A0244,Pressure testing - L00 North,8,MEP,North,L00,2027-08-31,2027-09-03,3,20,0.0,Not started,0
+R01,A0245,Pressure testing - L00 South,8,MEP,South,L00,2027-09-01,2027-09-09,8,0,0.0,Not started,1
+R01,A0246,Pressure testing - L00 Core,8,MEP,Core,L00,2027-09-02,2027-09-10,8,5,0.0,Not started,0
+R01,A0247,Pressure testing - L01 North,8,MEP,North,L01,2027-09-03,2027-09-16,13,0,0.0,Not started,1
+R01,A0248,Pressure testing - L01 South,8,MEP,South,L01,2027-09-05,2027-09-18,13,2,0.0,Not started,0
+R01,A0249,Pressure testing - L01 Core,8,MEP,Core,L01,2027-09-09,2027-09-17,8,20,0.0,Not started,0
+R01,A0250,Pressure testing - L02 North,8,MEP,North,L02,2027-09-12,2027-09-21,9,0,0.0,Not started,1
+R01,A0251,Pressure testing - L02 South,8,MEP,South,L02,2027-09-13,2027-09-27,14,15,0.0,Not started,0
+R01,A0252,Pressure testing - L02 Core,8,MEP,Core,L02,2027-09-15,2027-09-21,6,20,0.0,Not started,0
+R01,A0253,Pressure testing - L03 North,8,MEP,North,L03,2027-09-16,2027-10-01,15,0,0.0,Not started,1
+R01,A0254,Pressure testing - L03 South,8,MEP,South,L03,2027-09-19,2027-09-28,9,0,0.0,Not started,1
+R01,A0255,Pressure testing - L03 Core,8,MEP,Core,L03,2027-09-22,2027-09-27,5,10,0.0,Not started,0
+R01,A0256,Pressure testing - L04 North,8,MEP,North,L04,2027-09-24,2027-10-02,8,0,0.0,Not started,1
+R01,A0257,Pressure testing - L04 South,8,MEP,South,L04,2027-09-27,2027-10-12,15,0,0.0,Not started,1
+R01,A0258,Pressure testing - L04 Core,8,MEP,Core,L04,2027-09-30,2027-10-14,14,5,0.0,Not started,0
+R01,A0259,Electrical testing - L00 North,8,MEP,North,L00,2027-10-02,2027-10-09,7,10,0.0,Not started,0
+R01,A0260,Electrical testing - L00 South,8,MEP,South,L00,2027-10-05,2027-10-20,15,0,0.0,Not started,1
+R01,A0261,Electrical testing - L00 Core,8,MEP,Core,L00,2027-10-09,2027-10-13,4,0,0.0,Not started,1
+R01,A0262,Electrical testing - L01 North,8,MEP,North,L01,2027-10-11,2027-10-14,3,10,0.0,Not started,0
+R01,A0263,Electrical testing - L01 South,8,MEP,South,L01,2027-10-12,2027-10-18,6,0,0.0,Not started,1
+R01,A0264,Electrical testing - L01 Core,8,MEP,Core,L01,2027-10-14,2027-10-24,10,0,0.0,Not started,1
+R01,A0265,Electrical testing - L02 North,8,MEP,North,L02,2027-10-16,2027-10-23,7,10,0.0,Not started,0
+R01,A0266,Electrical testing - L02 South,8,MEP,South,L02,2027-10-17,2027-10-23,6,2,0.0,Not started,0
+R01,A0267,Electrical testing - L02 Core,8,MEP,Core,L02,2027-10-18,2027-10-31,13,10,0.0,Not started,0
+R01,A0268,Electrical testing - L03 North,8,MEP,North,L03,2027-10-21,2027-10-30,9,0,0.0,Not started,1
+R01,A0269,Electrical testing - L03 South,8,MEP,South,L03,2027-10-22,2027-10-29,7,15,0.0,Not started,0
+R01,A0270,Electrical testing - L03 Core,8,MEP,Core,L03,2027-10-24,2027-11-08,15,20,0.0,Not started,0
+R01,A0271,Electrical testing - L04 North,8,MEP,North,L04,2027-10-29,2027-11-06,8,0,0.0,Not started,1
+R01,A0272,Electrical testing - L04 South,8,MEP,South,L04,2027-10-31,2027-11-11,11,0,0.0,Not started,1
+R01,A0273,Electrical testing - L04 Core,8,MEP,Core,L04,2027-11-04,2027-11-17,13,0,0.0,Not started,1
+R01,A0274,Cx witness tests - L00 North,8,MEP,North,L00,2027-11-06,2027-11-14,8,2,0.0,Not started,0
+R01,A0275,Cx witness tests - L00 South,8,MEP,South,L00,2027-11-08,2027-11-12,4,0,0.0,Not started,1
+R01,A0276,Cx witness tests - L00 Core,8,MEP,Core,L00,2027-11-11,2027-11-16,5,2,0.0,Not started,0
+R01,A0277,Cx witness tests - L01 North,8,MEP,North,L01,2027-11-12,2027-11-19,7,2,0.0,Not started,0
+R01,A0278,Cx witness tests - L01 South,8,MEP,South,L01,2027-11-15,2027-11-19,4,2,0.0,Not started,0
+R01,A0279,Cx witness tests - L01 Core,8,MEP,Core,L01,2027-11-17,2027-11-26,9,0,0.0,Not started,1
+R01,A0280,Cx witness tests - L02 North,8,MEP,North,L02,2027-11-19,2027-12-03,14,15,0.0,Not started,0
+R01,A0281,Cx witness tests - L02 South,8,MEP,South,L02,2027-11-23,2027-12-02,9,0,0.0,Not started,1
+R01,A0282,Cx witness tests - L02 Core,8,MEP,Core,L02,2027-11-24,2027-12-05,11,0,0.0,Not started,1
+R01,A0283,Cx witness tests - L03 North,8,MEP,North,L03,2027-11-28,2027-12-07,9,0,0.0,Not started,1
+R01,A0284,Cx witness tests - L03 South,8,MEP,South,L03,2027-11-30,2027-12-06,6,5,0.0,Not started,0
+R01,A0285,Cx witness tests - L03 Core,8,MEP,Core,L03,2027-12-03,2027-12-06,3,0,0.0,Not started,1
+R01,A0286,Cx witness tests - L04 North,8,MEP,North,L04,2027-12-04,2027-12-13,9,0,0.0,Not started,1
+R01,A0287,Cx witness tests - L04 South,8,MEP,South,L04,2027-12-07,2027-12-18,11,2,0.0,Not started,0
+R01,A0288,Cx witness tests - L04 Core,8,MEP,Core,L04,2027-12-11,2027-12-24,13,5,0.0,Not started,0
+R01,A0289,Snagging - L00 Core,9,Management,Core,L00,2027-12-15,2027-12-29,14,5,0.0,Not started,0
+R01,A0290,O&M manuals - L00 Core,9,Management,Core,L00,2027-12-17,2027-12-30,13,15,0.0,Not started,0
+R01,A0291,Practical completion - L00 Core,9,Management,Core,L00,2027-12-20,2027-12-28,8,0,0.0,Not started,1
+R02,A0001,Site set-up - B1 Core,1,Civils,Core,B1,2026-01-12,2026-01-25,13,0,100.0,Completed,1
+R02,A0002,Demolition - B1 Core,1,Civils,Core,B1,2026-01-16,2026-01-19,3,2,100.0,Completed,0
+R02,A0003,Utility diversions - B1 Core,1,Civils,Core,B1,2026-01-17,2026-01-24,7,2,100.0,Completed,0
+R02,A0004,Piling - B1 North,2,Civils,North,B1,2026-01-18,2026-01-24,6,5,100.0,Completed,0
+R02,A0005,Piling - B1 South,2,Civils,South,B1,2026-01-19,2026-02-02,14,10,100.0,Completed,0
+R02,A0006,Piling - B1 Core,2,Civils,Core,B1,2026-01-23,2026-02-05,13,-5,100.0,Completed,1
+R02,A0007,Pile caps - B1 North,2,Civils,North,B1,2026-01-25,2026-02-05,11,0,100.0,Completed,1
+R02,A0008,Pile caps - B1 South,2,Civils,South,B1,2026-01-28,2026-02-09,12,0,100.0,Completed,1
+R02,A0009,Pile caps - B1 Core,2,Civils,Core,B1,2026-01-30,2026-02-02,3,0,100.0,Completed,1
+R02,A0010,Basement slab - B1 North,2,Civils,North,B1,2026-01-31,2026-02-04,4,0,100.0,Completed,1
+R02,A0011,Basement slab - B1 South,2,Civils,South,B1,2026-02-03,2026-02-09,6,-5,100.0,Completed,1
+R02,A0012,Basement slab - B1 Core,2,Civils,Core,B1,2026-02-04,2026-02-16,12,0,100.0,Completed,1
+R02,A0013,Basement walls - B1 North,2,Civils,North,B1,2026-02-06,2026-02-17,11,-5,100.0,Completed,1
+R02,A0014,Basement walls - B1 South,2,Civils,South,B1,2026-02-10,2026-02-24,14,2,100.0,Completed,0
+R02,A0015,Basement walls - B1 Core,2,Civils,Core,B1,2026-02-14,2026-02-28,14,-5,100.0,Completed,1
+R02,A0016,Columns - L00 North,3,Structures,North,L00,2026-02-16,2026-02-25,9,-5,100.0,Completed,1
+R02,A0017,Columns - L00 South,3,Structures,South,L00,2026-02-19,2026-03-01,10,0,100.0,Completed,1
+R02,A0018,Columns - L00 Core,3,Structures,Core,L00,2026-02-21,2026-02-28,7,10,100.0,Completed,0
+R02,A0019,Columns - L01 North,3,Structures,North,L01,2026-02-22,2026-03-09,15,2,100.0,Completed,0
+R02,A0020,Columns - L01 South,3,Structures,South,L01,2026-02-26,2026-03-12,14,5,100.0,Completed,0
+R02,A0021,Columns - L01 Core,3,Structures,Core,L01,2026-03-01,2026-03-09,8,0,100.0,Completed,1
+R02,A0022,Columns - L02 North,3,Structures,North,L02,2026-03-02,2026-03-07,5,5,100.0,Completed,0
+R02,A0023,Columns - L02 South,3,Structures,South,L02,2026-03-04,2026-03-19,15,5,100.0,Completed,0
+R02,A0024,Columns - L02 Core,3,Structures,Core,L02,2026-03-07,2026-03-11,4,0,100.0,Completed,1
+R02,A0025,Columns - L03 North,3,Structures,North,L03,2026-03-08,2026-03-17,9,2,100.0,Completed,0
+R02,A0026,Columns - L03 South,3,Structures,South,L03,2026-03-10,2026-03-18,8,0,100.0,Completed,1
+R02,A0027,Columns - L03 Core,3,Structures,Core,L03,2026-03-12,2026-03-24,12,10,100.0,Completed,0
+R02,A0028,Columns - L04 North,3,Structures,North,L04,2026-03-14,2026-03-29,15,5,100.0,Completed,0
+R02,A0029,Columns - L04 South,3,Structures,South,L04,2026-03-18,2026-04-01,14,5,100.0,Completed,0
+R02,A0030,Columns - L04 Core,3,Structures,Core,L04,2026-03-20,2026-03-31,11,0,100.0,Completed,1
+R02,A0031,Slab pour - L00 North,3,Structures,North,L00,2026-03-22,2026-03-31,9,0,100.0,Completed,1
+R02,A0032,Slab pour - L00 South,3,Structures,South,L00,2026-03-24,2026-04-04,11,-5,100.0,Completed,1
+R02,A0033,Slab pour - L00 Core,3,Structures,Core,L00,2026-03-28,2026-04-10,13,0,100.0,Completed,1
+R02,A0034,Slab pour - L01 North,3,Structures,North,L01,2026-04-01,2026-04-09,8,10,100.0,Completed,0
+R02,A0035,Slab pour - L01 South,3,Structures,South,L01,2026-04-04,2026-04-10,6,0,100.0,Completed,1
+R02,A0036,Slab pour - L01 Core,3,Structures,Core,L01,2026-04-05,2026-04-09,4,2,100.0,Completed,0
+R02,A0037,Slab pour - L02 North,3,Structures,North,L02,2026-04-06,2026-04-19,13,0,100.0,Completed,1
+R02,A0038,Slab pour - L02 South,3,Structures,South,L02,2026-04-09,2026-04-24,15,-5,100.0,Completed,1
+R02,A0039,Slab pour - L02 Core,3,Structures,Core,L02,2026-04-12,2026-04-16,4,2,100.0,Completed,0
+R02,A0040,Slab pour - L03 North,3,Structures,North,L03,2026-04-14,2026-04-18,4,-5,100.0,Completed,1
+R02,A0041,Slab pour - L03 South,3,Structures,South,L03,2026-04-16,2026-04-23,7,2,100.0,Completed,0
+R02,A0042,Slab pour - L03 Core,3,Structures,Core,L03,2026-04-18,2026-05-01,13,-5,100.0,Completed,1
+R02,A0043,Slab pour - L04 North,3,Structures,North,L04,2026-04-21,2026-04-26,5,0,100.0,Completed,1
+R02,A0044,Slab pour - L04 South,3,Structures,South,L04,2026-04-22,2026-04-30,8,0,100.0,Completed,1
+R02,A0045,Slab pour - L04 Core,3,Structures,Core,L04,2026-04-24,2026-05-07,13,-5,100.0,Completed,1
+R02,A0046,Core walls - L00 North,3,Structures,North,L00,2026-04-28,2026-05-12,14,5,100.0,Completed,0
+R02,A0047,Core walls - L00 South,3,Structures,South,L00,2026-04-30,2026-05-13,13,10,100.0,Completed,0
+R02,A0048,Core walls - L00 Core,3,Structures,Core,L00,2026-05-04,2026-05-16,12,0,100.0,Completed,1
+R02,A0049,Core walls - L01 North,3,Structures,North,L01,2026-05-08,2026-05-13,5,-5,100.0,Completed,1
+R02,A0050,Core walls - L01 South,3,Structures,South,L01,2026-05-09,2026-05-23,14,0,100.0,Completed,1
+R02,A0051,Core walls - L01 Core,3,Structures,Core,L01,2026-05-12,2026-05-17,5,0,100.0,Completed,1
+R02,A0052,Core walls - L02 North,3,Structures,North,L02,2026-05-14,2026-05-23,9,-5,100.0,Completed,1
+R02,A0053,Core walls - L02 South,3,Structures,South,L02,2026-05-17,2026-05-30,13,0,100.0,Completed,1
+R02,A0054,Core walls - L02 Core,3,Structures,Core,L02,2026-05-19,2026-05-30,11,0,100.0,Completed,1
+R02,A0055,Core walls - L03 North,3,Structures,North,L03,2026-05-22,2026-06-04,13,0,100.0,Completed,1
+R02,A0056,Core walls - L03 South,3,Structures,South,L03,2026-05-24,2026-06-08,15,0,100.0,Completed,1
+R02,A0057,Core walls - L03 Core,3,Structures,Core,L03,2026-05-27,2026-06-02,6,0,100.0,Completed,1
+R02,A0058,Core walls - L04 North,3,Structures,North,L04,2026-05-29,2026-06-13,15,0,100.0,Completed,1
+R02,A0059,Core walls - L04 South,3,Structures,South,L04,2026-06-02,2026-06-11,9,5,100.0,Completed,0
+R02,A0060,Core walls - L04 Core,3,Structures,Core,L04,2026-06-03,2026-06-07,4,0,100.0,Completed,1
+R02,A0061,Curtain wall install - L00 North,4,Facade,North,L00,2026-06-27,2026-07-09,12,-5,100.0,Completed,1
+R02,A0062,Curtain wall install - L00 South,4,Facade,South,L00,2026-06-15,2026-06-23,8,5,100.0,Completed,0
+R02,A0063,Curtain wall install - L00 Core,4,Facade,Core,L00,2026-07-01,2026-07-14,13,5,100.0,Completed,0
+R02,A0064,Curtain wall install - L01 North,4,Facade,North,L01,2026-06-26,2026-07-05,9,5,100.0,Completed,0
+R02,A0065,Curtain wall install - L01 South,4,Facade,South,L01,2026-06-22,2026-07-02,10,5,100.0,Completed,0
+R02,A0066,Curtain wall install - L01 Core,4,Facade,Core,L01,2026-07-04,2026-07-11,7,5,100.0,Completed,0
+R02,A0067,Curtain wall install - L02 North,4,Facade,North,L02,2026-07-07,2026-07-13,6,10,100.0,Completed,0
+R02,A0068,Curtain wall install - L02 South,4,Facade,South,L02,2026-07-10,2026-07-21,11,10,100.0,Completed,0
+R02,A0069,Curtain wall install - L02 Core,4,Facade,Core,L02,2026-07-07,2026-07-14,7,0,100.0,Completed,1
+R02,A0070,Curtain wall install - L03 North,4,Facade,North,L03,2026-07-20,2026-08-01,12,0,100.0,Completed,1
+R02,A0071,Curtain wall install - L03 South,4,Facade,South,L03,2026-07-19,2026-07-31,12,0,100.0,Completed,1
+R02,A0072,Curtain wall install - L03 Core,4,Facade,Core,L03,2026-07-18,2026-07-26,8,10,100.0,Completed,0
+R02,A0073,Curtain wall install - L04 North,4,Facade,North,L04,2026-07-21,2026-07-26,5,0,100.0,Completed,1
+R02,A0074,Curtain wall install - L04 South,4,Facade,South,L04,2026-07-15,2026-07-25,10,0,100.0,Completed,1
+R02,A0075,Curtain wall install - L04 Core,4,Facade,Core,L04,2026-07-22,2026-08-06,15,10,100.0,Completed,0
+R02,A0076,Roof membrane - Roof North,4,Facade,North,Roof,2026-07-30,2026-08-03,4,5,100.0,Completed,0
+R02,A0077,Roof membrane - Roof South,4,Facade,South,Roof,2026-07-24,2026-08-06,13,2,100.0,Completed,0
+R02,A0078,Roof membrane - Roof Core,4,Facade,Core,Roof,2026-08-08,2026-08-23,15,10,100.0,Completed,0
+R02,A0079,Glazing - L00 North,4,Facade,North,L00,2026-08-09,2026-08-18,9,-5,100.0,Completed,1
+R02,A0080,Glazing - L00 South,4,Facade,South,L00,2026-08-04,2026-08-08,4,0,100.0,Completed,1
+R02,A0081,Glazing - L00 Core,4,Facade,Core,L00,2026-08-04,2026-08-13,9,0,100.0,Completed,1
+R02,A0082,Glazing - L01 North,4,Facade,North,L01,2026-08-07,2026-08-17,10,2,100.0,Completed,0
+R02,A0083,Glazing - L01 South,4,Facade,South,L01,2026-08-25,2026-09-01,7,2,100.0,Completed,0
+R02,A0084,Glazing - L01 Core,4,Facade,Core,L01,2026-08-24,2026-08-27,3,2,100.0,Completed,0
+R02,A0085,Glazing - L02 North,4,Facade,North,L02,2026-08-22,2026-09-05,14,0,100.0,Completed,1
+R02,A0086,Glazing - L02 South,4,Facade,South,L02,2026-08-22,2026-09-04,13,2,100.0,Completed,0
+R02,A0087,Glazing - L02 Core,4,Facade,Core,L02,2026-08-22,2026-09-06,15,0,100.0,Completed,1
+R02,A0088,Glazing - L03 North,4,Facade,North,L03,2026-08-27,2026-09-11,15,0,100.0,Completed,1
+R02,A0089,Glazing - L03 South,4,Facade,South,L03,2026-09-02,2026-09-10,8,-5,100.0,Completed,1
+R02,A0090,Glazing - L03 Core,4,Facade,Core,L03,2026-09-15,2026-09-22,7,0,100.0,Completed,1
+R02,A0091,Glazing - L04 North,4,Facade,North,L04,2026-09-10,2026-09-15,5,5,100.0,Completed,0
+R02,A0092,Glazing - L04 South,4,Facade,South,L04,2026-09-06,2026-09-09,3,0,100.0,Completed,1
+R02,A0093,Glazing - L04 Core,4,Facade,Core,L04,2026-09-22,2026-10-06,14,-5,100.0,Completed,1
+R02,A0094,Ductwork first fix - L00 North,5,MEP,North,L00,2026-09-13,2026-09-24,11,2,100.0,Completed,0
+R02,A0095,Ductwork first fix - L00 South,5,MEP,South,L00,2026-09-10,2026-09-21,11,-5,100.0,Completed,1
+R02,A0096,Ductwork first fix - L00 Core,5,MEP,Core,L00,2026-09-08,2026-09-21,13,0,100.0,Completed,1
+R02,A0097,Ductwork first fix - L01 North,5,MEP,North,L01,2026-09-22,2026-10-05,13,5,100.0,Completed,0
+R02,A0098,Ductwork first fix - L01 South,5,MEP,South,L01,2026-09-28,2026-10-10,12,-5,100.0,Completed,1
+R02,A0099,Ductwork first fix - L01 Core,5,MEP,Core,L01,2026-09-24,2026-09-29,5,5,100.0,Completed,0
+R02,A0100,Ductwork first fix - L02 North,5,MEP,North,L02,2026-09-21,2026-10-06,15,5,100.0,Completed,0
+R02,A0101,Ductwork first fix - L02 South,5,MEP,South,L02,2026-09-23,2026-10-04,11,0,100.0,Completed,1
+R02,A0102,Ductwork first fix - L02 Core,5,MEP,Core,L02,2026-09-27,2026-09-30,3,-5,100.0,Completed,1
+R02,A0103,Ductwork first fix - L03 North,5,MEP,North,L03,2026-10-04,2026-10-12,8,0,100.0,Completed,1
+R02,A0104,Ductwork first fix - L03 South,5,MEP,South,L03,2026-09-30,2026-10-03,3,5,100.0,Completed,0
+R02,A0105,Ductwork first fix - L03 Core,5,MEP,Core,L03,2026-10-09,2026-10-17,8,5,100.0,Completed,0
+R02,A0106,Ductwork first fix - L04 North,5,MEP,North,L04,2026-10-13,2026-10-19,6,0,100.0,Completed,1
+R02,A0107,Ductwork first fix - L04 South,5,MEP,South,L04,2026-10-20,2026-10-26,6,10,100.0,Completed,0
+R02,A0108,Ductwork first fix - L04 Core,5,MEP,Core,L04,2026-10-21,2026-10-25,4,-5,100.0,Completed,1
+R02,A0109,Containment - L00 North,5,MEP,North,L00,2026-10-12,2026-10-26,14,0,100.0,Completed,1
+R02,A0110,Containment - L00 South,5,MEP,South,L00,2026-10-16,2026-10-20,4,-5,100.0,Completed,1
+R02,A0111,Containment - L00 Core,5,MEP,Core,L00,2026-10-21,2026-11-05,15,10,80.0,In progress,0
+R02,A0112,Containment - L01 North,5,MEP,North,L01,2026-11-02,2026-11-07,5,10,0.0,In progress,0
+R02,A0113,Containment - L01 South,5,MEP,South,L01,2026-10-29,2026-11-08,10,0,40.0,In progress,1
+R02,A0114,Containment - L01 Core,5,MEP,Core,L01,2026-11-01,2026-11-06,5,10,20.0,In progress,0
+R02,A0115,Containment - L02 North,5,MEP,North,L02,2026-11-02,2026-11-13,11,-5,0.0,In progress,1
+R02,A0116,Containment - L02 South,5,MEP,South,L02,2026-11-02,2026-11-11,9,0,0.0,In progress,1
+R02,A0117,Containment - L02 Core,5,MEP,Core,L02,2026-11-05,2026-11-16,11,0,0.0,Not started,1
+R02,A0118,Containment - L03 North,5,MEP,North,L03,2026-11-09,2026-11-23,14,0,0.0,Not started,1
+R02,A0119,Containment - L03 South,5,MEP,South,L03,2026-11-14,2026-11-28,14,0,0.0,Not started,1
+R02,A0120,Containment - L03 Core,5,MEP,Core,L03,2026-11-11,2026-11-20,9,0,0.0,Not started,1
+R02,A0121,Containment - L04 North,5,MEP,North,L04,2026-11-16,2026-11-29,13,0,0.0,Not started,1
+R02,A0122,Containment - L04 South,5,MEP,South,L04,2026-11-17,2026-11-27,10,5,0.0,Not started,0
+R02,A0123,Containment - L04 Core,5,MEP,Core,L04,2026-11-19,2026-11-29,10,-5,0.0,Not started,1
+R02,A0124,Pipework first fix - L00 North,5,MEP,North,L00,2026-11-26,2026-12-02,6,0,0.0,Not started,1
+R02,A0125,Pipework first fix - L00 South,5,MEP,South,L00,2026-12-03,2026-12-07,4,0,0.0,Not started,1
+R02,A0126,Pipework first fix - L00 Core,5,MEP,Core,L00,2026-12-01,2026-12-04,3,-5,0.0,Not started,1
+R02,A0127,Pipework first fix - L01 North,5,MEP,North,L01,2026-11-30,2026-12-11,11,2,0.0,Not started,0
+R02,A0128,Pipework first fix - L01 South,5,MEP,South,L01,2026-12-13,2026-12-25,12,0,0.0,Not started,1
+R02,A0129,Pipework first fix - L01 Core,5,MEP,Core,L01,2026-12-04,2026-12-07,3,5,0.0,Not started,0
+R02,A0130,Pipework first fix - L02 North,5,MEP,North,L02,2026-12-11,2026-12-25,14,2,0.0,Not started,0
+R02,A0131,Pipework first fix - L02 South,5,MEP,South,L02,2026-12-20,2026-12-23,3,0,0.0,Not started,1
+R02,A0132,Pipework first fix - L02 Core,5,MEP,Core,L02,2026-12-07,2026-12-11,4,-5,0.0,Not started,1
+R02,A0133,Pipework first fix - L03 North,5,MEP,North,L03,2026-12-18,2026-12-26,8,0,0.0,Not started,1
+R02,A0134,Pipework first fix - L03 South,5,MEP,South,L03,2026-12-16,2026-12-27,11,0,0.0,Not started,1
+R02,A0135,Pipework first fix - L03 Core,5,MEP,Core,L03,2026-12-13,2026-12-20,7,2,0.0,Not started,0
+R02,A0136,Pipework first fix - L04 North,5,MEP,North,L04,2026-12-17,2026-12-27,10,10,0.0,Not started,0
+R02,A0137,Pipework first fix - L04 South,5,MEP,South,L04,2026-12-21,2027-01-01,11,5,0.0,Not started,0
+R02,A0138,Pipework first fix - L04 Core,5,MEP,Core,L04,2026-12-20,2027-01-03,14,0,0.0,Not started,1
+R02,A0139,Ductwork second fix - L00 North,6,MEP,North,L00,2026-12-26,2027-01-07,12,0,0.0,Not started,1
+R02,A0140,Ductwork second fix - L00 South,6,MEP,South,L00,2026-12-26,2027-01-01,6,2,0.0,Not started,0
+R02,A0141,Ductwork second fix - L00 Core,6,MEP,Core,L00,2026-12-31,2027-01-15,15,2,0.0,Not started,0
+R02,A0142,Ductwork second fix - L01 North,6,MEP,North,L01,2026-12-31,2027-01-06,6,0,0.0,Not started,1
+R02,A0143,Ductwork second fix - L01 South,6,MEP,South,L01,2027-01-06,2027-01-10,4,0,0.0,Not started,1
+R02,A0144,Ductwork second fix - L01 Core,6,MEP,Core,L01,2027-01-05,2027-01-14,9,-5,0.0,Not started,1
+R02,A0145,Ductwork second fix - L02 North,6,MEP,North,L02,2027-01-07,2027-01-16,9,0,0.0,Not started,1
+R02,A0146,Ductwork second fix - L02 South,6,MEP,South,L02,2027-01-20,2027-01-30,10,5,0.0,Not started,0
+R02,A0147,Ductwork second fix - L02 Core,6,MEP,Core,L02,2027-01-24,2027-01-27,3,10,0.0,Not started,0
+R02,A0148,Ductwork second fix - L03 North,6,MEP,North,L03,2027-01-22,2027-02-04,13,0,0.0,Not started,1
+R02,A0149,Ductwork second fix - L03 South,6,MEP,South,L03,2027-01-26,2027-01-30,4,5,0.0,Not started,0
+R02,A0150,Ductwork second fix - L03 Core,6,MEP,Core,L03,2027-02-01,2027-02-10,9,5,0.0,Not started,0
+R02,A0151,Ductwork second fix - L04 North,6,MEP,North,L04,2027-01-30,2027-02-07,8,0,0.0,Not started,1
+R02,A0152,Ductwork second fix - L04 South,6,MEP,South,L04,2027-01-24,2027-01-30,6,0,0.0,Not started,1
+R02,A0153,Ductwork second fix - L04 Core,6,MEP,Core,L04,2027-01-27,2027-02-02,6,5,0.0,Not started,0
+R02,A0154,Final connections - L00 North,6,MEP,North,L00,2027-01-28,2027-02-07,10,5,0.0,Not started,0
+R02,A0155,Final connections - L00 South,6,MEP,South,L00,2027-01-30,2027-02-08,9,0,0.0,Not started,1
+R02,A0156,Final connections - L00 Core,6,MEP,Core,L00,2027-02-04,2027-02-11,7,-5,0.0,Not started,1
+R02,A0157,Final connections - L01 North,6,MEP,North,L01,2027-02-09,2027-02-15,6,5,0.0,Not started,0
+R02,A0158,Final connections - L01 South,6,MEP,South,L01,2027-02-05,2027-02-15,10,2,0.0,Not started,0
+R02,A0159,Final connections - L01 Core,6,MEP,Core,L01,2027-02-07,2027-02-11,4,0,0.0,Not started,1
+R02,A0160,Final connections - L02 North,6,MEP,North,L02,2027-02-10,2027-02-23,13,2,0.0,Not started,0
+R02,A0161,Final connections - L02 South,6,MEP,South,L02,2027-02-12,2027-02-15,3,-5,0.0,Not started,1
+R02,A0162,Final connections - L02 Core,6,MEP,Core,L02,2027-02-13,2027-02-28,15,-5,0.0,Not started,1
+R02,A0163,Final connections - L03 North,6,MEP,North,L03,2027-02-22,2027-02-27,5,2,0.0,Not started,0
+R02,A0164,Final connections - L03 South,6,MEP,South,L03,2027-02-26,2027-03-08,10,-5,0.0,Not started,1
+R02,A0165,Final connections - L03 Core,6,MEP,Core,L03,2027-03-04,2027-03-10,6,0,0.0,Not started,1
+R02,A0166,Final connections - L04 North,6,MEP,North,L04,2027-02-28,2027-03-03,3,0,0.0,Not started,1
+R02,A0167,Final connections - L04 South,6,MEP,South,L04,2027-02-27,2027-03-08,9,10,0.0,Not started,0
+R02,A0168,Final connections - L04 Core,6,MEP,Core,L04,2027-03-08,2027-03-17,9,0,0.0,Not started,1
+R02,A0169,Lighting install - L00 North,6,MEP,North,L00,2027-03-10,2027-03-25,15,2,0.0,Not started,0
+R02,A0170,Lighting install - L00 South,6,MEP,South,L00,2027-03-14,2027-03-21,7,-5,0.0,Not started,1
+R02,A0171,Lighting install - L00 Core,6,MEP,Core,L00,2027-03-10,2027-03-24,14,2,0.0,Not started,0
+R02,A0172,Lighting install - L01 North,6,MEP,North,L01,2027-03-18,2027-04-02,15,0,0.0,Not started,1
+R02,A0173,Lighting install - L01 South,6,MEP,South,L01,2027-03-26,2027-04-08,13,2,0.0,Not started,0
+R02,A0174,Lighting install - L01 Core,6,MEP,Core,L01,2027-04-01,2027-04-11,10,0,0.0,Not started,1
+R02,A0175,Lighting install - L02 North,6,MEP,North,L02,2027-03-21,2027-03-27,6,-5,0.0,Not started,1
+R02,A0176,Lighting install - L02 South,6,MEP,South,L02,2027-04-05,2027-04-11,6,0,0.0,Not started,1
+R02,A0177,Lighting install - L02 Core,6,MEP,Core,L02,2027-03-25,2027-04-06,12,0,0.0,Not started,1
+R02,A0178,Lighting install - L03 North,6,MEP,North,L03,2027-03-27,2027-04-07,11,0,0.0,Not started,1
+R02,A0179,Lighting install - L03 South,6,MEP,South,L03,2027-03-30,2027-04-13,14,0,0.0,Not started,1
+R02,A0180,Lighting install - L03 Core,6,MEP,Core,L03,2027-04-08,2027-04-11,3,-5,0.0,Not started,1
+R02,A0181,Lighting install - L04 North,6,MEP,North,L04,2027-04-17,2027-04-29,12,10,0.0,Not started,0
+R02,A0182,Lighting install - L04 South,6,MEP,South,L04,2027-04-07,2027-04-18,11,0,0.0,Not started,1
+R02,A0183,Lighting install - L04 Core,6,MEP,Core,L04,2027-04-19,2027-04-24,5,0,0.0,Not started,1
+R02,A0184,Partitions - L00 North,7,Architectural,North,L00,2027-04-15,2027-04-26,11,10,0.0,Not started,0
+R02,A0185,Partitions - L00 South,7,Architectural,South,L00,2027-04-15,2027-04-20,5,0,0.0,Not started,1
+R02,A0186,Partitions - L00 Core,7,Architectural,Core,L00,2027-04-20,2027-05-02,12,0,0.0,Not started,1
+R02,A0187,Partitions - L01 North,7,Architectural,North,L01,2027-04-15,2027-04-28,13,0,0.0,Not started,1
+R02,A0188,Partitions - L01 South,7,Architectural,South,L01,2027-04-20,2027-04-29,9,10,0.0,Not started,0
+R02,A0189,Partitions - L01 Core,7,Architectural,Core,L01,2027-04-23,2027-05-05,12,10,0.0,Not started,0
+R02,A0190,Partitions - L02 North,7,Architectural,North,L02,2027-05-06,2027-05-18,12,0,0.0,Not started,1
+R02,A0191,Partitions - L02 South,7,Architectural,South,L02,2027-05-06,2027-05-09,3,0,0.0,Not started,1
+R02,A0192,Partitions - L02 Core,7,Architectural,Core,L02,2027-05-03,2027-05-07,4,0,0.0,Not started,1
+R02,A0193,Partitions - L03 North,7,Architectural,North,L03,2027-05-04,2027-05-17,13,0,0.0,Not started,1
+R02,A0194,Partitions - L03 South,7,Architectural,South,L03,2027-05-10,2027-05-22,12,0,0.0,Not started,1
+R02,A0195,Partitions - L03 Core,7,Architectural,Core,L03,2027-05-11,2027-05-19,8,10,0.0,Not started,0
+R02,A0196,Partitions - L04 North,7,Architectural,North,L04,2027-05-14,2027-05-20,6,5,0.0,Not started,0
+R02,A0197,Partitions - L04 South,7,Architectural,South,L04,2027-05-20,2027-06-03,14,0,0.0,Not started,1
+R02,A0198,Partitions - L04 Core,7,Architectural,Core,L04,2027-05-21,2027-05-27,6,0,0.0,Not started,1
+R02,A0199,Ceilings - L00 North,7,Architectural,North,L00,2027-05-22,2027-05-31,9,0,0.0,Not started,1
+R02,A0200,Ceilings - L00 South,7,Architectural,South,L00,2027-05-20,2027-06-02,13,10,0.0,Not started,0
+R02,A0201,Ceilings - L00 Core,7,Architectural,Core,L00,2027-06-02,2027-06-09,7,0,0.0,Not started,1
+R02,A0202,Ceilings - L01 North,7,Architectural,North,L01,2027-05-31,2027-06-08,8,0,0.0,Not started,1
+R02,A0203,Ceilings - L01 South,7,Architectural,South,L01,2027-05-29,2027-06-01,3,10,0.0,Not started,0
+R02,A0204,Ceilings - L01 Core,7,Architectural,Core,L01,2027-05-29,2027-06-10,12,0,0.0,Not started,1
+R02,A0205,Ceilings - L02 North,7,Architectural,North,L02,2027-06-10,2027-06-14,4,10,0.0,Not started,0
+R02,A0206,Ceilings - L02 South,7,Architectural,South,L02,2027-06-01,2027-06-12,11,0,0.0,Not started,1
+R02,A0207,Ceilings - L02 Core,7,Architectural,Core,L02,2027-06-04,2027-06-15,11,0,0.0,Not started,1
+R02,A0208,Ceilings - L03 North,7,Architectural,North,L03,2027-06-07,2027-06-12,5,0,0.0,Not started,1
+R02,A0209,Ceilings - L03 South,7,Architectural,South,L03,2027-06-13,2027-06-17,4,0,0.0,Not started,1
+R02,A0210,Ceilings - L03 Core,7,Architectural,Core,L03,2027-06-10,2027-06-18,8,0,0.0,Not started,1
+R02,A0211,Ceilings - L04 North,7,Architectural,North,L04,2027-06-19,2027-06-24,5,5,0.0,Not started,0
+R02,A0212,Ceilings - L04 South,7,Architectural,South,L04,2027-06-20,2027-07-01,11,-5,0.0,Not started,1
+R02,A0213,Ceilings - L04 Core,7,Architectural,Core,L04,2027-06-19,2027-06-26,7,0,0.0,Not started,1
+R02,A0214,Floor finishes - L00 North,7,Architectural,North,L00,2027-07-06,2027-07-21,15,2,0.0,Not started,0
+R02,A0215,Floor finishes - L00 South,7,Architectural,South,L00,2027-06-28,2027-07-09,11,-5,0.0,Not started,1
+R02,A0216,Floor finishes - L00 Core,7,Architectural,Core,L00,2027-06-29,2027-07-12,13,10,0.0,Not started,0
+R02,A0217,Floor finishes - L01 North,7,Architectural,North,L01,2027-07-13,2027-07-20,7,0,0.0,Not started,1
+R02,A0218,Floor finishes - L01 South,7,Architectural,South,L01,2027-07-14,2027-07-18,4,5,0.0,Not started,0
+R02,A0219,Floor finishes - L01 Core,7,Architectural,Core,L01,2027-07-08,2027-07-15,7,5,0.0,Not started,0
+R02,A0220,Floor finishes - L02 North,7,Architectural,North,L02,2027-07-18,2027-07-22,4,5,0.0,Not started,0
+R02,A0221,Floor finishes - L02 South,7,Architectural,South,L02,2027-07-12,2027-07-23,11,0,0.0,Not started,1
+R02,A0222,Floor finishes - L02 Core,7,Architectural,Core,L02,2027-07-17,2027-07-24,7,-5,0.0,Not started,1
+R02,A0223,Floor finishes - L03 North,7,Architectural,North,L03,2027-07-20,2027-08-01,12,2,0.0,Not started,0
+R02,A0224,Floor finishes - L03 South,7,Architectural,South,L03,2027-07-16,2027-07-30,14,0,0.0,Not started,1
+R02,A0225,Floor finishes - L03 Core,7,Architectural,Core,L03,2027-07-20,2027-07-26,6,5,0.0,Not started,0
+R02,A0226,Floor finishes - L04 North,7,Architectural,North,L04,2027-07-22,2027-08-04,13,10,0.0,Not started,0
+R02,A0227,Floor finishes - L04 South,7,Architectural,South,L04,2027-08-01,2027-08-12,11,0,0.0,Not started,1
+R02,A0228,Floor finishes - L04 Core,7,Architectural,Core,L04,2027-08-10,2027-08-17,7,5,0.0,Not started,0
+R02,A0229,Joinery - L00 North,7,Architectural,North,L00,2027-07-30,2027-08-03,4,0,0.0,Not started,1
+R02,A0230,Joinery - L00 South,7,Architectural,South,L00,2027-08-01,2027-08-10,9,-5,0.0,Not started,1
+R02,A0231,Joinery - L00 Core,7,Architectural,Core,L00,2027-08-16,2027-08-19,3,5,0.0,Not started,0
+R02,A0232,Joinery - L01 North,7,Architectural,North,L01,2027-08-08,2027-08-16,8,-5,0.0,Not started,1
+R02,A0233,Joinery - L01 South,7,Architectural,South,L01,2027-08-15,2027-08-28,13,-5,0.0,Not started,1
+R02,A0234,Joinery - L01 Core,7,Architectural,Core,L01,2027-08-12,2027-08-17,5,0,0.0,Not started,1
+R02,A0235,Joinery - L02 North,7,Architectural,North,L02,2027-08-12,2027-08-22,10,0,0.0,Not started,1
+R02,A0236,Joinery - L02 South,7,Architectural,South,L02,2027-08-20,2027-09-03,14,0,0.0,Not started,1
+R02,A0237,Joinery - L02 Core,7,Architectural,Core,L02,2027-08-17,2027-08-28,11,0,0.0,Not started,1
+R02,A0238,Joinery - L03 North,7,Architectural,North,L03,2027-08-26,2027-08-30,4,-5,0.0,Not started,1
+R02,A0239,Joinery - L03 South,7,Architectural,South,L03,2027-08-23,2027-09-06,14,-5,0.0,Not started,1
+R02,A0240,Joinery - L03 Core,7,Architectural,Core,L03,2027-09-05,2027-09-16,11,-5,0.0,Not started,1
+R02,A0241,Joinery - L04 North,7,Architectural,North,L04,2027-08-26,2027-09-03,8,-5,0.0,Not started,1
+R02,A0242,Joinery - L04 South,7,Architectural,South,L04,2027-09-03,2027-09-14,11,10,0.0,Not started,0
+R02,A0243,Joinery - L04 Core,7,Architectural,Core,L04,2027-09-08,2027-09-17,9,2,0.0,Not started,0
+R02,A0244,Pressure testing - L00 North,8,MEP,North,L00,2027-09-10,2027-09-13,3,10,0.0,Not started,0
+R02,A0245,Pressure testing - L00 South,8,MEP,South,L00,2027-09-18,2027-09-26,8,0,0.0,Not started,1
+R02,A0246,Pressure testing - L00 Core,8,MEP,Core,L00,2027-09-09,2027-09-17,8,2,0.0,Not started,0
+R02,A0247,Pressure testing - L01 North,8,MEP,North,L01,2027-09-13,2027-09-26,13,0,0.0,Not started,1
+R02,A0248,Pressure testing - L01 South,8,MEP,South,L01,2027-09-12,2027-09-25,13,10,0.0,Not started,0
+R02,A0249,Pressure testing - L01 Core,8,MEP,Core,L01,2027-09-26,2027-10-04,8,2,0.0,Not started,0
+R02,A0250,Pressure testing - L02 North,8,MEP,North,L02,2027-09-24,2027-10-03,9,-5,0.0,Not started,1
+R02,A0251,Pressure testing - L02 South,8,MEP,South,L02,2027-09-20,2027-10-04,14,-5,0.0,Not started,1
+R02,A0252,Pressure testing - L02 Core,8,MEP,Core,L02,2027-09-27,2027-10-03,6,-5,0.0,Not started,1
+R02,A0253,Pressure testing - L03 North,8,MEP,North,L03,2027-10-07,2027-10-22,15,5,0.0,Not started,0
+R02,A0254,Pressure testing - L03 South,8,MEP,South,L03,2027-10-03,2027-10-12,9,5,0.0,Not started,0
+R02,A0255,Pressure testing - L03 Core,8,MEP,Core,L03,2027-09-29,2027-10-04,5,-5,0.0,Not started,1
+R02,A0256,Pressure testing - L04 North,8,MEP,North,L04,2027-10-15,2027-10-23,8,2,0.0,Not started,0
+R02,A0257,Pressure testing - L04 South,8,MEP,South,L04,2027-10-18,2027-11-02,15,0,0.0,Not started,1
+R02,A0258,Pressure testing - L04 Core,8,MEP,Core,L04,2027-10-17,2027-10-31,14,2,0.0,Not started,0
+R02,A0259,Electrical testing - L00 North,8,MEP,North,L00,2027-10-16,2027-10-23,7,2,0.0,Not started,0
+R02,A0260,Electrical testing - L00 South,8,MEP,South,L00,2027-10-17,2027-11-01,15,2,0.0,Not started,0
+R02,A0261,Electrical testing - L00 Core,8,MEP,Core,L00,2027-10-26,2027-10-30,4,-5,0.0,Not started,1
+R02,A0262,Electrical testing - L01 North,8,MEP,North,L01,2027-10-23,2027-10-26,3,0,0.0,Not started,1
+R02,A0263,Electrical testing - L01 South,8,MEP,South,L01,2027-11-02,2027-11-08,6,2,0.0,Not started,0
+R02,A0264,Electrical testing - L01 Core,8,MEP,Core,L01,2027-10-28,2027-11-07,10,5,0.0,Not started,0
+R02,A0265,Electrical testing - L02 North,8,MEP,North,L02,2027-10-23,2027-10-30,7,-5,0.0,Not started,1
+R02,A0266,Electrical testing - L02 South,8,MEP,South,L02,2027-10-31,2027-11-06,6,0,0.0,Not started,1
+R02,A0267,Electrical testing - L02 Core,8,MEP,Core,L02,2027-10-25,2027-11-07,13,5,0.0,Not started,0
+R02,A0268,Electrical testing - L03 North,8,MEP,North,L03,2027-11-04,2027-11-13,9,10,0.0,Not started,0
+R02,A0269,Electrical testing - L03 South,8,MEP,South,L03,2027-10-29,2027-11-05,7,0,0.0,Not started,1
+R02,A0270,Electrical testing - L03 Core,8,MEP,Core,L03,2027-10-31,2027-11-15,15,0,0.0,Not started,1
+R02,A0271,Electrical testing - L04 North,8,MEP,North,L04,2027-11-08,2027-11-16,8,0,0.0,Not started,1
+R02,A0272,Electrical testing - L04 South,8,MEP,South,L04,2027-11-07,2027-11-18,11,10,0.0,Not started,0
+R02,A0273,Electrical testing - L04 Core,8,MEP,Core,L04,2027-11-25,2027-12-08,13,2,0.0,Not started,0
+R02,A0274,Cx witness tests - L00 North,8,MEP,North,L00,2027-11-16,2027-11-24,8,-5,0.0,Not started,1
+R02,A0275,Cx witness tests - L00 South,8,MEP,South,L00,2027-11-22,2027-11-26,4,2,0.0,Not started,0
+R02,A0276,Cx witness tests - L00 Core,8,MEP,Core,L00,2027-11-23,2027-11-28,5,5,0.0,Not started,0
+R02,A0277,Cx witness tests - L01 North,8,MEP,North,L01,2027-11-26,2027-12-03,7,-5,0.0,Not started,1
+R02,A0278,Cx witness tests - L01 South,8,MEP,South,L01,2027-11-25,2027-11-29,4,0,0.0,Not started,1
+R02,A0279,Cx witness tests - L01 Core,8,MEP,Core,L01,2027-11-29,2027-12-08,9,-5,0.0,Not started,1
+R02,A0280,Cx witness tests - L02 North,8,MEP,North,L02,2027-12-06,2027-12-20,14,5,0.0,Not started,0
+R02,A0281,Cx witness tests - L02 South,8,MEP,South,L02,2027-12-05,2027-12-14,9,0,0.0,Not started,1
+R02,A0282,Cx witness tests - L02 Core,8,MEP,Core,L02,2027-12-01,2027-12-12,11,-5,0.0,Not started,1
+R02,A0283,Cx witness tests - L03 North,8,MEP,North,L03,2027-12-10,2027-12-19,9,0,0.0,Not started,1
+R02,A0284,Cx witness tests - L03 South,8,MEP,South,L03,2027-12-07,2027-12-13,6,0,0.0,Not started,1
+R02,A0285,Cx witness tests - L03 Core,8,MEP,Core,L03,2027-12-24,2027-12-27,3,2,0.0,Not started,0
+R02,A0286,Cx witness tests - L04 North,8,MEP,North,L04,2027-12-14,2027-12-23,9,0,0.0,Not started,1
+R02,A0287,Cx witness tests - L04 South,8,MEP,South,L04,2027-12-17,2027-12-28,11,0,0.0,Not started,1
+R02,A0288,Cx witness tests - L04 Core,8,MEP,Core,L04,2028-01-01,2028-01-14,13,0,0.0,Not started,1
+R02,A0289,Snagging - L00 Core,9,Management,Core,L00,2027-12-15,2027-12-29,14,0,0.0,Not started,1
+R02,A0290,O&M manuals - L00 Core,9,Management,Core,L00,2027-12-20,2028-01-02,13,0,0.0,Not started,1
+R02,A0291,Practical completion - L00 Core,9,Management,Core,L00,2027-12-30,2028-01-07,8,2,0.0,Not started,0
