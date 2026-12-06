@@ -14,43 +14,65 @@
 
 # COMMAND ----------
 
+# Parameters (also settable as job base_parameters)
+dbutils.widgets.text("endpoint", "databricks-meta-llama-3-3-70b-instruct")
+ENDPOINT = dbutils.widgets.get("endpoint")
+
 import os, sys
-REPO = os.path.dirname(os.getcwd())          # notebook lives in <repo>/notebooks
+# Locate the repo root from this notebook's own path (works from a Git folder, interactively or as a job).
+_ctx = dbutils.notebook.entry_point.getDbutils().notebook().getContext()
+_nb_path = _ctx.notebookPath().get()                     # e.g. /Users/<me>/schedule-copilot/notebooks/01_run_on_databricks
+if not _nb_path.startswith("/Workspace"):
+    _nb_path = "/Workspace" + _nb_path
+REPO = os.path.dirname(os.path.dirname(_nb_path))         # notebook lives in <repo>/notebooks
+if not os.path.exists(os.path.join(REPO, "src")):          # fallback: cwd is <repo>/notebooks
+    REPO = os.path.dirname(os.getcwd())
 sys.path[:0] = [os.path.join(REPO, "src"), REPO]
 os.chdir(REPO)
 
 import mlflow
+USER = _ctx.userName().get()
+mlflow.set_experiment(f"/Users/{USER}/schedule-copilot-eval")   # one experiment for all endpoints -> easy comparison
 mlflow.langchain.autolog()                    # every LLM call in the pipeline becomes a trace
 
 # COMMAND ----------
 
-# MAGIC %md ## 1. Data: build the synthetic programme and register it as Delta tables
+# MAGIC %md ## 1. Data: register the synthetic programme as Delta tables
+# MAGIC The CSVs and SQLite DB are committed (deterministic, `data/generate_data.py`). SQLite is copied to local
+# MAGIC disk because SQLite does not work reliably on the workspace file system.
 
 # COMMAND ----------
 
-import subprocess
-subprocess.run([sys.executable, "data/generate_data.py"], check=True)
+import shutil, tempfile
+import pandas as pd
+
+if not os.path.exists(os.path.join(REPO, "data", "schedule.db")):
+    import subprocess
+    subprocess.run([sys.executable, "data/generate_data.py"], check=True)
+LOCAL_DB = os.path.join(tempfile.gettempdir(), "schedule.db")
+shutil.copy(os.path.join(REPO, "data", "schedule.db"), LOCAL_DB)
 
 CATALOG_SCHEMA = "workspace.default"         # Free Edition default; change if needed
 for t in ["activities", "relationships", "revisions", "wbs"]:
-    (spark.read.option("header", True).option("inferSchema", True).csv(f"file:{REPO}/data/{t}.csv")
-        .write.mode("overwrite").saveAsTable(f"{CATALOG_SCHEMA}.schedule_{t}"))
+    pdf = pd.read_csv(os.path.join(REPO, "data", f"{t}.csv"), dtype={"wbs_code": str})
+    spark.createDataFrame(pdf).write.mode("overwrite").option("overwriteSchema", True).saveAsTable(f"{CATALOG_SCHEMA}.schedule_{t}")
 display(spark.sql(f"SELECT revision_id, COUNT(*) n, SUM(is_critical) critical FROM {CATALOG_SCHEMA}.schedule_activities GROUP BY 1"))
 
 # COMMAND ----------
 
 # MAGIC %md
 # MAGIC ## 2. Model: Databricks Foundation Model API
-# MAGIC The agent is model-agnostic. Here it uses a pay-per-token serving endpoint available in the workspace.
+# MAGIC The agent is model-agnostic. Here it uses a pay-per-token serving endpoint (set with the `endpoint` widget).
 
 # COMMAND ----------
 
 from databricks_langchain import ChatDatabricks
-ENDPOINT = "databricks-meta-llama-3-3-70b-instruct"   # pick any chat endpoint listed under Serving
 llm = ChatDatabricks(endpoint=ENDPOINT, temperature=0)
 
 from schedule_copilot.agent import ScheduleCopilot
-agent = ScheduleCopilot(llm)   # the eval uses the SQLite copy so that results are identical to local runs
+from schedule_copilot.db import Database
+db = Database(LOCAL_DB)        # the eval uses the SQLite copy so that results are identical to local runs
+agent = ScheduleCopilot(llm, db=db)
 
 r = agent.ask("Which envelope activities are critical in R02 and what is causing the facade delay?")
 print(r.route, "|", r.sql, "|", r.doc_ids)
@@ -64,11 +86,10 @@ print("Unsupported citations:", r.unsupported_citations)
 # COMMAND ----------
 
 from eval.run_eval import evaluate, load_golden
-from schedule_copilot.db import Database
 
 golden = load_golden()
 with mlflow.start_run(run_name=f"eval-{ENDPOINT}"):
-    summary, per = evaluate(agent, golden, Database())
+    summary, per = evaluate(agent, golden, db)
     mlflow.log_params({"endpoint": ENDPOINT, "n_questions": summary["n"]})
     mlflow.log_metrics({k.replace("@", "_at_"): v for k, v in summary.items() if isinstance(v, (int, float))})
     mlflow.log_table({k: [str(p.get(k)) for p in per] for k in ["id", "question", "route", "sql", "exec_match", "recall", "answer"]},
@@ -79,5 +100,11 @@ summary
 
 # MAGIC %md
 # MAGIC ## 4. Compare models
-# MAGIC Re-run section 3 with another `ENDPOINT` (e.g. a smaller, cheaper model) and compare runs in the
-# MAGIC MLflow Experiment UI: execution accuracy vs latency vs tokens is the trade-off a customer cares about.
+# MAGIC Re-run with another `endpoint` (e.g. a smaller, cheaper model) and compare runs in the
+# MAGIC `schedule-copilot-eval` MLflow experiment: execution accuracy vs latency vs tokens is the trade-off a customer cares about.
+
+# COMMAND ----------
+
+# Return the metrics (and per-question results) to the caller, e.g. `databricks jobs get-run-output`.
+import json
+dbutils.notebook.exit(json.dumps({"endpoint": ENDPOINT, "summary": summary, "per_question": per}, default=str))
