@@ -45,12 +45,13 @@ question
 
 | Metric | Definition |
 |---|---|
-| route_accuracy | router chose the right path |
+| route_accuracy | router chose the right path (BOTH is accepted for a single-source question, since it still covers it) |
 | sql_valid_rate | generated SQL passed guardrails and executed |
-| **execution_accuracy** | generated SQL returns the same result as the gold SQL (order-insensitive, extra columns allowed) |
-| retrieval_recall@3 | share of gold chunks retrieved |
-| citation_precision | share of citations that exist in the evidence |
-| latency p50/p95, avg tokens | operational cost |
+| **execution_accuracy** | on the 22 questions with a gold query (20 SQL + 2 mixed): generated SQL returns the same result as the gold SQL (order-insensitive, extra columns allowed, numbers within ±0.05 because gold values are rounded) |
+| retrieval_recall@3 | share of gold chunks retrieved (retrieval only runs when the router picks DOCS or BOTH) |
+| citation_precision | share of citations in the answer that exist in the evidence (activity IDs in the SQL result, retrieved chunk labels) |
+| latency p50/p95 | end-to-end per question, **excluding** time spent waiting on rate limits (HTTP 429); wall-clock p50 and retry counts are reported separately |
+| avg tokens, est. cost | tokens per question; cost = MLflow trace cost estimate summed over the run |
 
 ```bash
 python eval/run_eval.py --llm oracle     # harness self-check with a stub model (validates the plumbing, NOT a model score)
@@ -60,11 +61,40 @@ python eval/run_eval.py --mlflow         # also log metrics + per-question table
 
 ### Results
 
-| Model / endpoint | Exec. accuracy | SQL valid | Route acc. | Recall@3 | Citation precision | p50 latency | Avg tokens |
-|---|---|---|---|---|---|---|---|
-| _fill in after your first run_ | | | | | | | |
+Run on **2026-12-06** on **Databricks Free Edition** (serverless job running `notebooks/01_run_on_databricks.py` from a Git folder), Foundation Model API pay-per-token endpoints, temperature 0, prompt v1, all 29 questions. Metrics and per-question tables are logged to the MLflow experiment `schedule-copilot-eval`.
 
-The retrieval step is deterministic: recall@3 = 1.0 on the golden set with TF-IDF.
+| Model / endpoint | Exec. accuracy | SQL valid | Route acc. | Recall@3 | Citation precision | p50 latency | Avg tokens | Est. cost / question |
+|---|---|---|---|---|---|---|---|---|
+| Llama 3.3 70B (`databricks-meta-llama-3-3-70b-instruct`) | **77.3%** (17/22) | 100% | 100% | 1.00 | 96.9% | 2.27 s | 1,093 | $0.00071 |
+| Gemma 3 12B (`databricks-gemma-3-12b`) | 68.2% (15/22) | 100% | 100% | 1.00 | 95.5% | 2.12 s | 979 | $0.00020 |
+
+- Latency excludes rate-limit back-off. Free Edition throttles requests per minute: each run hit 34–35 HTTP 429 retries (76–78 s of waiting in total), so the wall-clock p50 was 4.70 s (Llama) and 4.86 s (Gemma).
+- Cost is MLflow's per-trace estimate summed over each run (29 questions): $0.021 for Llama, $0.006 for Gemma.
+- One run per model at temperature 0, so there is no variance estimate. With 22 SQL-graded questions, one question is 4.5 points: the accuracy gap between the two models is 2 questions.
+
+![MLflow run comparison: Gemma 3 12B vs Llama 3.3 70B](docs/mlflow.png)
+
+*MLflow experiment `schedule-copilot-eval`, comparison of the two v1 runs.*
+
+**Findings.** Llama 3.3 70B answers two more SQL questions correctly than Gemma 3 12B (77% vs 68% execution accuracy) at about 3.6× the estimated cost per question, with similar model latency (~2.2 s p50). On a 22-question SQL set that gap is small, so a larger golden set is needed before choosing a model on accuracy alone. The most common failure for both models is date logic on ISO-string dates: subtracting or adding days to text dates and reversed slip comparisons (q04, q09, q10, b02). The next most common is filtering on the wrong field or an exact name (q15, q19), and q17 is ambiguous (21 activities tie for the longest duration, gold lists all of them). Next steps: SQLite date-function guidance and few-shot examples written independently of the golden set, a hold-out question set to measure them, repeated runs for variance, and an LLM-as-judge faithfulness check.
+
+### Iterations
+
+All on Llama 3.3 70B, Databricks Free Edition, same 29 questions. No golden question, paraphrase or gold SQL was put into any prompt, and the SQL prompt was not changed.
+
+| Version | Change | Exec. accuracy | Route acc. | Recall@3 | Citation precision | p50 latency | Avg tokens |
+|---|---|---|---|---|---|---|---|
+| v0 | initial prompts | 77.3% (17/22)* | 89.7% | 0.667 | 27.0% | 2.59 s | 961 |
+| v1 | router and answer prompts rewritten | 77.3% (17/22) | 100% | 1.00 | 96.9% | 2.27 s | 1,093 |
+
+\* The v0 run logged 72.7% (16/22). It was re-scored offline to 77.3% after the numeric-tolerance harness fix below, by re-executing its generated SQL on the same database (no new model calls); only q20 changed.
+
+- **v0 → v1, answer prompt.** v0 showed citation examples (`[A0123]`, `[file.md#n]`) and Llama copied them literally, even "citing" the SQL query. The citation check flagged them correctly. v1 describes the citation format without copyable placeholders and says to cite only IDs and labels that literally appear in the evidence.
+- **v0 → v1, router prompt.** v0 sent "why / how / what does X mean" document questions to SQL, which also skipped retrieval (hence recall 0.667). v1 describes what the programme data contains (structured fields only, no causes or rules) and what the four documents cover.
+- **Harness fixes** (bugs in the evaluation code, found while reviewing failures; none of them changes a gold answer):
+  1. Rate-limit-aware latency: client-side retries were hiding ~60 s HTTP 429 back-offs inside the latency metric. The agent now retries 429s itself and excludes the waiting time.
+  2. SQL extraction: replies fenced as ```` ```sqlite ```` left a stray `ite` before the query, turning correct SQL into errors.
+  3. Numeric tolerance: an unrounded but correct percentage (60.82 vs gold `ROUND(..., 1)` = 60.8) was scored wrong.
 
 ## Quick start (local)
 
@@ -87,7 +117,8 @@ python eval/run_eval.py
    - generates the data and registers it as Delta tables (`workspace.default.schedule_*`);
    - runs the agent on a **Foundation Model API** endpoint (OpenAI-compatible `/serving-endpoints` API, same client as local runs), with **MLflow tracing**;
    - runs the evaluation and logs metrics plus a per-question table to **MLflow**;
-   - lets you change `ENDPOINT` and compare models (accuracy vs latency vs cost) in the Experiment UI.
+   - lets you change the `endpoint` widget (or job parameter) and compare models (accuracy vs latency vs cost) in the `schedule-copilot-eval` experiment;
+   - returns the metrics as JSON via `dbutils.notebook.exit`, so it can run as a job (`databricks jobs submit` with `base_parameters: {"endpoint": "..."}`).
 
 ## Next steps
 
