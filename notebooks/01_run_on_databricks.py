@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # Schedule Copilot on Databricks
 # MAGIC Grounded Q&A over a construction programme: Text2SQL + document retrieval, with guardrails,
