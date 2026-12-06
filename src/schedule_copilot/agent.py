@@ -52,20 +52,49 @@ class AgentResult:
     citations: list[str] = field(default_factory=list)
     unsupported_citations: list[str] = field(default_factory=list)
     sql_attempts: int = 0
-    latency_s: float = 0.0
+    latency_s: float = 0.0          # end-to-end latency EXCLUDING time spent waiting on rate limits (HTTP 429)
+    wall_latency_s: float = 0.0     # end-to-end wall-clock latency, including rate-limit waits
+    throttle_wait_s: float = 0.0    # time spent on rejected (429) calls and backoff sleeps
+    rate_limit_retries: int = 0
     tokens: int = 0
+
+
+def is_rate_limit(e: Exception) -> bool:
+    """True for HTTP 429 / rate-limit errors from OpenAI-compatible or Databricks clients."""
+    if getattr(e, "status_code", None) == 429 or type(e).__name__ == "RateLimitError":
+        return True
+    msg = str(e)
+    return "429" in msg or "REQUEST_LIMIT_EXCEEDED" in msg or "rate limit" in msg.lower()
 
 
 class ScheduleCopilot:
     def __init__(self, llm: BaseChatModel, db: Database | None = None, retriever: Retriever | None = None,
-                 max_sql_retries: int = 2):
+                 max_sql_retries: int = 2, max_rate_limit_retries: int = 12, backoff_s: float = 2.0,
+                 max_backoff_s: float = 30.0):
         self.llm, self.db = llm, db or Database()
         self.retriever = retriever or Retriever()
         self.max_sql_retries = max_sql_retries
+        # Rate-limit handling lives here (not in the HTTP client) so that the waiting time can be measured
+        # and excluded from latency: on shared/free endpoints 429 back-off otherwise dominates the numbers.
+        self.max_rate_limit_retries, self.backoff_s, self.max_backoff_s = max_rate_limit_retries, backoff_s, max_backoff_s
 
     # -- helpers -----------------------------------------------------------------
+    def _invoke(self, messages, res: AgentResult):
+        delay = self.backoff_s
+        for attempt in range(self.max_rate_limit_retries + 1):
+            t0 = time.perf_counter()
+            try:
+                return self.llm.invoke(messages)
+            except Exception as e:  # noqa: BLE001
+                if not is_rate_limit(e) or attempt == self.max_rate_limit_retries:
+                    raise
+                res.rate_limit_retries += 1
+                time.sleep(delay)
+                res.throttle_wait_s += time.perf_counter() - t0   # rejected call + back-off sleep
+                delay = min(delay * 2, self.max_backoff_s)
+
     def _call(self, system: str, user: str, res: AgentResult) -> str:
-        msg = self.llm.invoke([SystemMessage(system), HumanMessage(user)])
+        msg = self._invoke([SystemMessage(system), HumanMessage(user)], res)
         usage = getattr(msg, "usage_metadata", None) or {}
         res.tokens += int(usage.get("total_tokens", 0))
         return msg.content if isinstance(msg.content, str) else str(msg.content)
@@ -110,7 +139,9 @@ class ScheduleCopilot:
             evidence += [f"[{c.chunk_id}] {c.text}" for c, _ in hits]
         res.answer = self._call(ANSWER_PROMPT, f"Question: {question}\n\nEvidence:\n" + "\n\n".join(evidence), res)
         res.citations, res.unsupported_citations = self.verify(res)
-        res.latency_s = round(time.perf_counter() - t0, 3)
+        res.wall_latency_s = round(time.perf_counter() - t0, 3)
+        res.throttle_wait_s = round(res.throttle_wait_s, 3)
+        res.latency_s = round(res.wall_latency_s - res.throttle_wait_s, 3)
         return res
 
     def verify(self, res: AgentResult) -> tuple[list[str], list[str]]:

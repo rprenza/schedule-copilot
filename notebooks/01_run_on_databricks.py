@@ -9,7 +9,7 @@
 
 # COMMAND ----------
 
-# MAGIC %pip install -q langchain-core langchain-openai databricks-langchain sqlglot scikit-learn mlflow
+# MAGIC %pip install -q --retries 5 --timeout 60 langchain-core langchain-openai sqlglot scikit-learn mlflow
 # MAGIC %restart_python
 
 # COMMAND ----------
@@ -62,12 +62,17 @@ display(spark.sql(f"SELECT revision_id, COUNT(*) n, SUM(is_critical) critical FR
 
 # MAGIC %md
 # MAGIC ## 2. Model: Databricks Foundation Model API
-# MAGIC The agent is model-agnostic. Here it uses a pay-per-token serving endpoint (set with the `endpoint` widget).
+# MAGIC The agent is model-agnostic. Here it uses a pay-per-token serving endpoint (set with the `endpoint` widget),
+# MAGIC called through the workspace's OpenAI-compatible `/serving-endpoints` API with the notebook's own credentials.
+# MAGIC The same client is used for local runs, so results are comparable. Rate-limited calls (HTTP 429, common on
+# MAGIC Free Edition) are retried by the agent and their waiting time is excluded from the latency metric.
 
 # COMMAND ----------
 
-from databricks_langchain import ChatDatabricks
-llm = ChatDatabricks(endpoint=ENDPOINT, temperature=0)
+from databricks.sdk import WorkspaceClient
+from schedule_copilot.llm import get_llm
+HOST = WorkspaceClient().config.host.rstrip("/")
+llm = get_llm(ENDPOINT, base_url=f"{HOST}/serving-endpoints", api_key=_ctx.apiToken().get())
 
 from schedule_copilot.agent import ScheduleCopilot
 from schedule_copilot.db import Database

@@ -1,11 +1,15 @@
 """SQL guardrails: only a single read-only SELECT over allowed tables, with a row limit."""
 from __future__ import annotations
 
+import re
+
 import sqlglot
 from sqlglot import exp
 
 ALLOWED_TABLES = {"activities", "relationships", "revisions", "wbs"}
 MAX_ROWS = 200
+# language tag right after an opening ``` fence: "sql", "sqlite", "SQL", ... (followed by newline or space)
+_FENCE_LANG = re.compile(r"^[ \t]*(?:sqlite3?|sql|postgresql|postgres|mysql|ansi)?[ \t]*(?:\r?\n|(?=\s))", re.I)
 
 
 class UnsafeSQL(ValueError):
@@ -13,12 +17,13 @@ class UnsafeSQL(ValueError):
 
 
 def extract_sql(text: str) -> str:
-    """Pull SQL out of an LLM reply (handles ```sql fences and leading prose)."""
+    """Pull SQL out of an LLM reply (handles ```sql / ```sqlite / bare fences and leading prose)."""
     t = text.strip()
     if "```" in t:
         parts = t.split("```")
-        block = next((p for p in parts[1::2]), t)
-        t = block[3:] if block.lower().startswith("sql") else block
+        t = next((p for p in parts[1::2]), t)
+        # drop the fence's language tag (e.g. "sql", "sqlite", "SQL") on the opening line
+        t = _FENCE_LANG.sub("", t, count=1)
     return t.strip().rstrip(";").strip()
 
 

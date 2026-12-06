@@ -33,8 +33,15 @@ def test_guardrails_add_limit_and_allow_cte():
     validate("WITH x AS (SELECT * FROM activities) SELECT COUNT(*) FROM x")
 
 
-def test_extract_sql_from_fenced_reply():
-    assert extract_sql("Here you go:\n```sql\nSELECT 1;\n```") == "SELECT 1"
+@pytest.mark.parametrize("reply", [
+    "Here you go:\n```sql\nSELECT 1;\n```",
+    "```sqlite\nSELECT 1\n```",
+    "```SQL\nSELECT 1\n```",
+    "```\nSELECT 1\n```",
+    "SELECT 1;",
+])
+def test_extract_sql_from_fenced_reply(reply):
+    assert extract_sql(reply) == "SELECT 1"
 
 
 # --- retrieval ----------------------------------------------------------------
@@ -62,6 +69,26 @@ def test_agent_self_corrects_bad_sql():
     res = ScheduleCopilot(llm).ask("How many activities?")
     assert res.sql_attempts == 2 and res.sql_error is None
     assert res.rows.rows[0][0] == 291
+
+
+def test_agent_retries_rate_limits_and_excludes_wait_from_latency():
+    class RateLimited(Exception):
+        status_code = 429
+
+    class FlakyLLM(FakeListChatModel):
+        fails_left: int = 2
+
+        def invoke(self, *a, **kw):
+            if self.fails_left:
+                self.fails_left -= 1
+                raise RateLimited("429 REQUEST_LIMIT_EXCEEDED")
+            return super().invoke(*a, **kw)
+
+    llm = FlakyLLM(responses=["DOCS", "Crane lifting stops above the wind limit [method_statement_facade.md#1]"])
+    res = ScheduleCopilot(llm, backoff_s=0.05).ask("At what wind speed does crane lifting stop?")
+    assert res.rate_limit_retries == 2 and res.route == "DOCS"
+    assert res.throttle_wait_s >= 0.1
+    assert abs(res.wall_latency_s - res.throttle_wait_s - res.latency_s) < 0.01
 
 
 def test_agent_flags_invented_citation():

@@ -7,7 +7,9 @@ Metrics
                         (order-insensitive; every gold column must appear among predicted columns)
   retrieval_recall@3    share of gold document chunks retrieved
   citation_precision    share of citations in the answer that exist in the evidence
-  latency p50 / p95, avg tokens per question
+  latency p50 / p95     end-to-end per question, EXCLUDING time waiting on rate limits (HTTP 429)
+  wall_latency_p50      wall clock, including rate-limit waits; rate_limit_retries, throttle_wait_total_s
+  avg tokens per question
 
 Usage
   python eval/run_eval.py                    # uses the real LLM from env vars (see llm.py)
@@ -66,6 +68,8 @@ def evaluate(agent: ScheduleCopilot, golden: list[dict], db: Database) -> tuple[
         row = {"id": g["id"], "type": g["type"], "question": g["question"], "error": err,
                "latency_s": round(time.perf_counter() - t0, 3)}
         if r is not None:
+            row.update(latency_s=r.latency_s, wall_latency_s=r.wall_latency_s, throttle_wait_s=r.throttle_wait_s,
+                       rate_limit_retries=r.rate_limit_retries)
             row.update(route=r.route, sql=r.sql, sql_error=r.sql_error, docs=r.doc_ids, answer=r.answer,
                        citations=r.citations, unsupported=r.unsupported_citations, tokens=r.tokens,
                        sql_attempts=r.sql_attempts)
@@ -85,6 +89,7 @@ def evaluate(agent: ScheduleCopilot, golden: list[dict], db: Database) -> tuple[
         return round(sum(vals) / len(vals), 3) if vals else None
 
     lat = sorted(p["latency_s"] for p in per)
+    wall = sorted(p.get("wall_latency_s", p["latency_s"]) for p in per)
     summary = {
         "n": len(per),
         "errors": sum(1 for p in per if p["error"]),
@@ -95,6 +100,9 @@ def evaluate(agent: ScheduleCopilot, golden: list[dict], db: Database) -> tuple[
         "citation_precision": mean("cite_precision"),
         "latency_p50_s": round(statistics.median(lat), 3),
         "latency_p95_s": round(lat[min(len(lat) - 1, int(0.95 * len(lat)))], 3),
+        "wall_latency_p50_s": round(statistics.median(wall), 3),
+        "rate_limit_retries": sum(p.get("rate_limit_retries", 0) for p in per),
+        "throttle_wait_total_s": round(sum(p.get("throttle_wait_s", 0) for p in per), 1),
         "avg_tokens": mean("tokens"),
     }
     return summary, per

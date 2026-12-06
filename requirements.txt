@@ -6,4 +6,3 @@ pandas>=2.0
 pytest>=8
 # optional
 mlflow>=2.15
-databricks-langchain

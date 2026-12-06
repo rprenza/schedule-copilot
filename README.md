@@ -71,7 +71,7 @@ The retrieval step is deterministic: recall@3 = 1.0 on the golden set with TF-ID
 ```bash
 pip install -r requirements.txt && pip install -e .
 python data/generate_data.py
-pytest -q                                  # 12 tests: guardrails, retrieval, metric, self-correction, citation check, harness
+pytest -q                                  # 17 tests: guardrails, SQL extraction, retrieval, metric, self-correction, rate-limit retry, citation check, harness
 
 export LLM_BASE_URL="https://<workspace>.cloud.databricks.com/serving-endpoints"   # or any OpenAI-compatible URL
 export LLM_API_KEY="<token>"
@@ -85,7 +85,7 @@ python eval/run_eval.py
 1. Workspace → **Create → Git folder** → paste this repo URL.
 2. Open `notebooks/01_run_on_databricks.py` and **Run all**. It:
    - generates the data and registers it as Delta tables (`workspace.default.schedule_*`);
-   - runs the agent on a **Foundation Model API** endpoint via `ChatDatabricks`, with **MLflow tracing**;
+   - runs the agent on a **Foundation Model API** endpoint (OpenAI-compatible `/serving-endpoints` API, same client as local runs), with **MLflow tracing**;
    - runs the evaluation and logs metrics plus a per-question table to **MLflow**;
    - lets you change `ENDPOINT` and compare models (accuracy vs latency vs cost) in the Experiment UI.
 
