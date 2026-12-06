@@ -22,10 +22,16 @@ from .db import SCHEMA_DOC, Database, QueryResult
 from .guardrails import UnsafeSQL, extract_sql, validate
 from .retriever import Retriever
 
-ROUTE_PROMPT = """Classify the user question about a construction project.
+ROUTE_PROMPT = """Classify the user question about a construction project. Two sources are available:
+- Programme data: structured fields only, per activity and revision (names, WBS, zone, level, planned dates,
+  durations, float, percent complete, status, criticality, logic links). It contains no explanations,
+  causes, rules or procedures.
+- Project documents (text): the monthly progress report (progress, causes of delay, risks), contract notes
+  (contractual procedures and definitions), method statements (how the work is carried out) and the
+  commissioning plan (testing and handover).
 Reply with exactly one word:
-- SQL   if it needs facts from the programme data (activities, dates, float, status, revisions, counts)
-- DOCS  if it needs project documents (reports, contract notes, method statements, procedures)
+- SQL   if the answer is a fact, list, count or date that can be read or computed from the programme data
+- DOCS  if it asks why something happens, how something is done, what a term or rule means, or about procedures
 - BOTH  if it needs both."""
 
 SQL_PROMPT = f"""You translate questions about a construction programme into ONE SQLite SELECT query.
@@ -33,7 +39,12 @@ SQL_PROMPT = f"""You translate questions about a construction programme into ONE
 Return only the SQL, no explanation."""
 
 ANSWER_PROMPT = """You are a construction planning assistant. Answer the question using ONLY the evidence below.
-- Cite every activity you mention as [A0123] and every document fact as [file.md#n].
+Citations:
+- When you mention an activity, cite its activity_id exactly as it appears in the SQL result, in square brackets.
+- When you use a document excerpt, cite the label shown in square brackets at the start of that excerpt, copied exactly.
+- Cite only labels and IDs that literally appear in the evidence. Never cite the SQL query, column names, row
+  numbers or made-up labels. A fact from an aggregate result (a count, a total, a percentage) needs no citation.
+Content:
 - If the evidence is insufficient, say so plainly. Never invent dates, numbers or activities.
 - Be concise: a direct answer first, then up to 5 supporting bullets."""
 

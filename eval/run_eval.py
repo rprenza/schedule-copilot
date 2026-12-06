@@ -46,10 +46,33 @@ def _norm(v):
     return v
 
 
+NUM_TOL = 0.05  # gold numbers are rounded to at most 1 decimal; an unrounded but correct value must still match
+
+
+def _is_num(v) -> bool:
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+
+def _sort_key(v):
+    return (0, float(v), "") if _is_num(v) else (1, 0.0, str(v))
+
+
+def _col_equal(g: list, p: list) -> bool:
+    if len(g) != len(p):
+        return False
+    for a, b in zip(sorted(g, key=_sort_key), sorted(p, key=_sort_key)):
+        if _is_num(a) and _is_num(b):
+            if abs(a - b) > NUM_TOL + 1e-9:
+                return False
+        elif a != b:
+            return False
+    return True
+
+
 def results_match(gold_cols: list[list], pred_cols: list[list]) -> bool:
-    """Each gold column (as a multiset) must equal some predicted column."""
-    preds = [sorted(map(_norm, c), key=str) for c in pred_cols]
-    return all(sorted(map(_norm, g), key=str) in preds for g in gold_cols)
+    """Each gold column (as a multiset) must equal some predicted column (numbers within NUM_TOL)."""
+    preds = [list(map(_norm, c)) for c in pred_cols]
+    return all(any(_col_equal(list(map(_norm, g)), p) for p in preds) for g in gold_cols)
 
 
 def columns(rows: list[tuple]) -> list[list]:

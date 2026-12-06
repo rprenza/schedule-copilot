@@ -58,6 +58,13 @@ def test_results_match_is_order_insensitive_and_allows_extra_columns():
     assert not results_match(gold, [["A0001"]])
 
 
+def test_results_match_tolerates_gold_rounding_only():
+    assert results_match([[60.8]], [[60.824742268041234]])     # unrounded but correct
+    assert results_match([[15]], [[15.0]])
+    assert not results_match([[60.8]], [[60.9]])
+    assert not results_match([["A0101"]], [["A0101", "A0101"]])  # duplicates still count
+
+
 # --- agent --------------------------------------------------------------------
 def test_agent_self_corrects_bad_sql():
     llm = FakeListChatModel(responses=[
